@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Jason Patric",
+    "description": "American actor born in 1966, notable for The Lost Boys and A Line of Fire."
+  },
+  {
+    "name": "Guillaume de Tonquédec",
+    "description": "French actor born in 1966, notable for What's in a Name? and Dracula: A Love Tale."
+  },
+  {
+    "name": "Kerry Condon",
+    "description": "Irish actress born in 1983, Oscar-nominated for The Banshees of Inisherin and F1."
+  },
+  {
+    "name": "Karen Lopez",
+    "description": "Filipino actress, appeared in Maalikaya and local films."
+  },
+  {
+    "name": "Shogo Sakata",
+    "description": "Japanese voice actor, involved in Chainsaw Man and other anime."
+  },
+  {
+    "name": "Henry Hunter Hall",
+    "description": "American actor, notable in When They See Us and War of the Worlds."
+  },
+  {
+    "name": "Ramiro Blas",
+    "description": "Argentine actor, notable for El Marginal and Gunman."
+  },
+  {
+    "name": "Jon Bernthal",
+    "description": "American actor born in 1976, famous for The Punisher and The Accountant 2."
+  },
+  {
+    "name": "Michael Roof",
+    "description": "American actor, notable in xXx (died in 2005)."
+  },
+  {
+    "name": "Charlette Wasita Hermenau",
+    "description": "Thai actress, notable in Love Untangled and local films."
+  },
+  {
+    "name": "Mark Chao",
+    "description": "Taiwanese actor born in 1984, famous for the Detective Dee series."
+  },
+  {
+    "name": "William Feng",
+    "description": "Chinese actor born in 1978, famous for Wolf Totem and Detective Dee."
+  },
+  {
+    "name": "Jennifer Grant",
+    "description": "American actress born in 1966, daughter of Cary Grant, appeared in A Big Bold Beautiful Journey."
+  },
+  {
+    "name": "Teo Briones",
+    "description": "American actor born in 2005, notable for Chucky and Final Destination Bloodlines."
+  },
+  {
+    "name": "Forrest Goodluck",
+    "description": "Native American actor born in 1998, notable for The Revenant and Trust."
+  },
+  {
+    "name": "Alba August",
+    "description": "Swedish actress born in 1993, notable for The Rain and Stockholm Bloodbath."
+  },
+  {
+    "name": "Michael Jai White",
+    "description": "American actor and martial artist born in 1967, famous for Spawn and Hostile Takeover."
+  },
+  {
+    "name": "Antje Traue",
+    "description": "German actress born in 1981, notable for Man of Steel and Fall for Me."
+  },
+  {
+    "name": "Jim Jefferies",
+    "description": "Australian comedian born in 1977, appeared in HIM and comedy shows."
+  },
+  {
+    "name": "David Harbour",
+    "description": "American actor born in 1975, famous for Stranger Things and Thunderbolts*."
+  },
+  {
+    "name": "Sarah Pidgeon",
+    "description": "American actress, appeared in Tiny Beautiful Things and I Know What You Did Last Summer."
+  },
+  {
+    "name": "Megan Mullally",
+    "description": "American actress born in 1958, Emmy winner for Will & Grace and The Fabulous Four."
+  },
+  {
+    "name": "Nico Parker",
+    "description": "British actress born in 2004, notable for Dumbo and How to Train Your Dragon."
+  },
+  {
+    "name": "Hana Vagnerová",
+    "description": "Czech actress, appeared in Borders of Love and local films."
+  },
+  {
+    "name": "Sophia Hammons",
+    "description": "Young American actress, appeared in Under the Banner of Heaven and Freakier Friday."
+  },
+  {
+    "name": "Brad Pitt",
+    "description": "American actor born in 1963, legend for Fight Club and F1."
+  },
+  {
+    "name": "Michaela Longden",
+    "description": "British actress, notable in Rob1n and horror films."
+  },
+  {
+    "name": "Lou Diamond Phillips",
+    "description": "American actor born in 1962, famous for La Bamba and Get Fast."
+  },
+  {
+    "name": "Rachel Brosnahan",
+    "description": "American actress born in 1990, Emmy winner for The Marvelous Mrs. Maisel and Superman."
+  },
+  {
+    "name": "Ellie Bamber",
+    "description": "British actress born in 1997, notable for Nocturnal Animals and William Tell."
+  },
+  {
+    "name": "Beritan Balcı",
+    "description": "Turkish actress, notable in She Said Maybe and local films."
+  },
+  {
+    "name": "Rupert Friend",
+    "description": "British actor born in 1981, famous for Homeland and Jurassic World Rebirth."
+  },
+  {
+    "name": "Dan Stevens",
+    "description": "British actor born in 1982, famous for Downton Abbey and The Ritual."
+  },
+  {
+    "name": "Cokey Falkow",
+    "description": "South African actor, appeared in A Working Man and action films."
+  },
+  {
+    "name": "Auliʻi Cravalho",
+    "description": "American actress born in 2000, voiced Moana in Moana and Moana 2."
+  },
+  {
+    "name": "Jason Momoa",
+    "description": "American actor born in 1979, famous for Aquaman and A Minecraft Movie."
+  },
+  {
+    "name": "Sam Rockwell",
+    "description": "American actor born in 1968, Oscar winner for Three Billboards and The Bad Guys 2."
+  },
+  {
+    "name": "Kris Phillips",
+    "description": "American-Chinese actor, appeared in Creation of the Gods II and Chinese films."
+  },
+  {
+    "name": "Claes Bang",
+    "description": "Danish actor born in 1967, notable for The Square and Stockholm Bloodbath."
+  },
+  {
+    "name": "Hugh Jackman",
+    "description": "Australian actor born in 1968, famous for Wolverine in Deadpool & Wolverine."
+  },
+  {
+    "name": "Yvonne Orji",
+    "description": "American-Nigerian actress born in 1983, notable for Insecure and The Wrong Paris."
+  },
+  {
+    "name": "Ben Schnetzer",
+    "description": "American actor born in 1990, notable for Pride and Swiped."
+  },
+  {
+    "name": "Brian Cox",
+    "description": "Scottish actor born in 1946, famous for Succession and The Veteran."
+  },
+  {
+    "name": "Flo Fagerli",
+    "description": "Young Norwegian actress, appeared in The Ugly Stepsister."
+  },
+  {
+    "name": "Gabriel Howell",
+    "description": "Young British actor, appeared in How to Train Your Dragon and Bodies."
+  },
+  {
+    "name": "Lu Yanting",
+    "description": "Chinese voice actress, famous for Nezha in Ne Zha."
+  },
+  {
+    "name": "Katrina Bowden",
+    "description": "American actress born in 1988, famous for 30 Rock and A Line of Fire."
+  },
+  {
+    "name": "Philip Keung Ho-Man",
+    "description": "Hong Kong actor, notable for Trivisa and Striking Rescue."
+  },
+  {
+    "name": "Jodie Comer",
+    "description": "British actress born in 1993, Emmy winner for Killing Eve and 28 Years Later."
+  },
+  {
+    "name": "Michael Segal",
+    "description": "Italian actor, appeared in Dead Bride and horror films."
+  },
+  {
+    "name": "Luke Pasqualino",
+    "description": "British actor born in 1990, notable for Skins and Red Sonja."
+  },
+  {
+    "name": "Lu Qi",
+    "description": "Chinese voice actor, notable in Ne Zha."
+  },
+  {
+    "name": "Danielle Brooks",
+    "description": "American actress born in 1989, Oscar-nominated for The Color Purple and A Minecraft Movie."
+  },
+  {
+    "name": "Aliya Raymundo",
+    "description": "Filipino actress, appeared in Maalikaya and local films."
+  },
+  {
+    "name": "Timothy V. Murphy",
+    "description": "Irish actor, appeared in Sons of Anarchy and The Fabulous Four."
+  },
+  {
+    "name": "Aimee Stolte",
+    "description": "American actress, notable in The Curse of Audrey Earnshaw and Hostile Takeover."
+  },
+  {
+    "name": "Owen Patrick Joyner",
+    "description": "American actor born in 2000, notable for Knight Squad and Final Destination Bloodlines."
+  },
+  {
+    "name": "Tyriq Withers",
+    "description": "American actor, notable for Tell Me Lies and I Know What You Did Last Summer."
+  },
+  {
+    "name": "Michael Ironside",
+    "description": "Canadian actor born in 1950, famous for Total Recall and Nobody."
+  },
+  {
+    "name": "Jack Black",
+    "description": "American actor born in 1969, famous for Kung Fu Panda and A Minecraft Movie."
+  },
+  {
+    "name": "Ophaphoom Chitapan",
+    "description": "Thai actor, appeared in Laila and local films."
+  },
+  {
+    "name": "Miles Teller",
+    "description": "American actor born in 1987, famous for Whiplash and The Gorge."
+  },
+  {
+    "name": "Esai Morales",
+    "description": "American actor born in 1962, notable for La Bamba and Mission: Impossible."
+  },
+  {
+    "name": "Richard Harmon",
+    "description": "Canadian actor born in 1991, notable for The 100 and Final Destination Bloodlines."
+  },
+  {
+    "name": "Owen McKenny",
+    "description": "Young actor, appeared in Unknown Number: The High School Catfish."
+  },
+  {
+    "name": "Denzel Washington",
+    "description": "American actor born in 1954, two-time Oscar winner for Training Day and Highest 2 Lowest."
+  },
+  {
+    "name": "Babloo Prithiveeraj",
+    "description": "Indian actor, appeared in Laila and Tamil-Telugu films."
+  },
+  {
+    "name": "Madison Pettis",
+    "description": "American actress born in 1998, famous for Cory in the House and The Wrong Paris."
+  },
+  {
+    "name": "Zoe Saldaña",
+    "description": "American actress born in 1978, famous for Avatar, Guardians of the Galaxy, and Elio."
+  },
+  {
+    "name": "Josh Heuston",
+    "description": "Australian actor, appeared in Dangerous Animals and local films."
+  },
+  {
+    "name": "Mason Thames",
+    "description": "Young American actor born in 2007, notable for The Black Phone and How to Train Your Dragon."
+  },
+  {
+    "name": "Svenja Jung",
+    "description": "German actress, notable in Fall for Me and European films."
+  },
+  {
+    "name": "Tom Hardy",
+    "description": "British actor born in 1977, famous for Inception and Venom: The Last Dance."
+  },
+  {
+    "name": "Ben Wang",
+    "description": "American actor, notable for American Born Chinese and Karate Kid: Legends."
+  },
+  {
+    "name": "Cuba Gooding Jr.",
+    "description": "American actor born in 1968, Oscar winner for Jerry Maguire and appeared in A Line of Fire."
+  },
+  {
+    "name": "Jack Kesy",
+    "description": "American actor born in 1986, notable for Hellboy and The Pickup."
+  },
+  {
+    "name": "Nathan Fillion",
+    "description": "Canadian-American actor born in 1971, famous for Castle and Superman."
+  },
+  {
+    "name": "James Clayton",
+    "description": "Australian actor, notable in Get Fast and independent films."
+  },
+  {
+    "name": "Kier Legaspi",
+    "description": "Filipino actor, appeared in Tuhog and local films."
+  },
+  {
+    "name": "Priyanka Chopra Jonas",
+    "description": "Indian actress born in 1982, famous for Quantico and Heads of State."
+  },
+  {
+    "name": "Michael B. Jordan",
+    "description": "American actor born in 1987, famous for Black Panther and Sinners."
+  },
+  {
+    "name": "Michael Peña",
+    "description": "American actor born in 1976, famous for Ant-Man and Secret Headquarters."
+  },
+  {
+    "name": "James Corden",
+    "description": "British actor born in 1978, famous for The Late Late Show and Smurfs."
+  },
+  {
+    "name": "Tijan Marei",
+    "description": "German actress, appeared in Fall for Me and local films."
+  },
+  {
+    "name": "Karl Glusman",
+    "description": "American actor, notable for Nocturnal Animals and Eenie Meanie."
+  },
+  {
+    "name": "Cha Woo-min",
+    "description": "South Korean actor, appeared in Love Untangled and Korean dramas."
+  },
+  {
+    "name": "Scott Baio",
+    "description": "American actor born in 1960, famous for Happy Days and A Line of Fire."
+  },
+  {
+    "name": "Rash Flores",
+    "description": "Filipino actor, appeared in Ligaw and local films."
+  },
+  {
+    "name": "Craig T. Nelson",
+    "description": "American actor born in 1944, voiced Mr. Incredible in The Incredibles."
+  },
+  {
+    "name": "Ryan Reynolds",
+    "description": "Canadian-American actor born in 1976, famous for Deadpool & Wolverine."
+  },
+  {
+    "name": "J.K. Simmons",
+    "description": "American actor born in 1955, Oscar winner for Whiplash and The Accountant 2."
+  },
+  {
+    "name": "Zhang Zifeng",
+    "description": "Chinese actress born in 2001, notable for Sister and The Shadow's Edge."
+  },
+  {
+    "name": "Nick Offerman",
+    "description": "American actor born in 1970, famous for Parks and Recreation and Smurfs."
+  },
+  {
+    "name": "Bruno Núñez",
+    "description": "Spanish actor, appeared in Sirāt and European films."
+  },
+  {
+    "name": "Julia Garner",
+    "description": "American actress born in 1994, Emmy winner for Ozark and Weapons."
+  },
+  {
+    "name": "Emma Corrin",
+    "description": "British actress born in 1995, famous for The Crown and Deadpool & Wolverine."
+  },
+  {
+    "name": "Ashley Thomas",
+    "description": "British actor, notable for Them, The Ipcress File, and The Veteran."
+  },
+  {
+    "name": "Keith L. Williams",
+    "description": "Young American actor born in 2007, notable for Good Boys and Secret Headquarters."
+  },
+  {
+    "name": "Jared Abrahamson",
+    "description": "Canadian actor, notable for Travelers and Relay."
+  },
+  {
+    "name": "Jorge R. Gutierrez",
+    "description": "Mexican director born in 1975, famous for The Book of Life and Aztec Batman."
+  }
+]
