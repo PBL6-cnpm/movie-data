@@ -1,0 +1,2195 @@
+
+[
+    {
+      "name": "Aaron Eckhart",
+      "description": "American actor born in 1968, famous for his role as Harvey Dent in The Dark Knight and Thank You for Smoking."
+    },
+    {
+      "name": "Aaron Taylor-Johnson",
+      "description": "British actor born in 1990, known for Kick-Ass, Godzilla and his role in 28 Years Later."
+    },
+    {
+      "name": "Abhimanyu Singh",
+      "description": "Indian actor, featured in Gulaal, Rakht Charitra and supporting role in Laila."
+    },
+    {
+      "name": "Abigail Cowen",
+      "description": "American actress born in 1998, famous for Fate: The Winx Saga and her role in The Ritual."
+    },
+    {
+      "name": "Adam Cantor",
+      "description": "American actor, featured in supporting roles in The Home and independent films."
+    },
+    {
+      "name": "Adi Bielski",
+      "description": "Diễn viên Israel, nổi bật trong The Veteran và các dự án quốc tế."
+    },
+    {
+      "name": "Aerol Carmelo",
+      "description": "Diễn viên Philippines, tham gia Boss Ma'am và phim địa phương."
+    },
+    {
+      "name": "Ahn Hyo-seop",
+      "description": "Diễn viên Hàn-Canada sinh năm 1995, nổi tiếng với Business Proposal và KPop Demon Hunters."
+    },
+    {
+      "name": "Aimee Stolte",
+      "description": "Diễn viên Mỹ, nổi bật trong The Curse of Audrey Earnshaw và Hostile Takeover."
+    },
+    {
+      "name": "Akanksha Sharma",
+      "description": "Diễn viên Ấn Độ, tham gia Laila và Bollywood."
+    },
+    {
+      "name": "Akari Kito",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi tiếng với Nezuko trong Demon Slayer và Call of the Night."
+    },
+    {
+      "name": "Akira Ishida",
+      "description": "Diễn viên lồng tiếng Nhật Bản sinh năm 1967, nổi tiếng với Kotaro Katsura trong Gintama và Kaworu Nagisa trong Neon Genesis Evangelion."
+    },
+    {
+      "name": "Al Pacino",
+      "description": "Diễn viên Mỹ huyền thoại sinh năm 1940, đoạt Oscar với Scent of a Woman và nổi tiếng với The Godfather."
+    },
+    {
+      "name": "Alanna Bale",
+      "description": "Diễn viên Canada, tham gia Sort Of, Cardinal và Humane."
+    },
+    {
+      "name": "Alba August",
+      "description": "Diễn viên Thụy Điển sinh năm 1993, nổi bật với The Rain và Stockholm Bloodbath."
+    },
+    {
+      "name": "Alden Ehrenreich",
+      "description": "Diễn viên Mỹ sinh năm 1989, được biết đến với Han Solo trong Solo: A Star Wars Story và Weapons."
+    },
+    {
+      "name": "Aleks Paunovic",
+      "description": "Diễn viên Canada sinh năm 1969, nổi tiếng với Van Helsing, Hawkeye và Hostile Takeover."
+    },
+    {
+      "name": "Aleksey Serebryakov",
+      "description": "Diễn viên Nga sinh năm 1964, nổi bật trong Leviathan và Nobody."
+    },
+    {
+      "name": "Alfie Williams",
+      "description": "Diễn viên trẻ Anh, tham gia 28 Years Later và các vai kinh dị."
+    },
+    {
+      "name": "Ali Asistio",
+      "description": "Diễn viên Philippines, nổi bật trong Ligaw và phim địa phương."
+    },
+    {
+      "name": "Ali Hillis",
+      "description": "Diễn viên Mỹ sinh năm 1978, nổi tiếng với lồng tiếng Mass Effect và The Ultimate Life."
+    },
+    {
+      "name": "Alisha Ahamed",
+      "description": "Diễn viên Canada, tham gia Get Fast và các dự án truyền hình."
+    },
+    {
+      "name": "Alison Brie",
+      "description": "Diễn viên Mỹ sinh năm 1982, nổi tiếng với Community, GLOW và Together."
+    },
+    {
+      "name": "Aliya Raymundo",
+      "description": "Diễn viên Philippines, tham gia Maalikaya và phim địa phương."
+    },
+    {
+      "name": "Allison Robertson",
+      "description": "Nhạc sĩ Mỹ, guitarist của The Donnas, tham gia diễn xuất trong The Accountant 2."
+    },
+    {
+      "name": "Allison Williams",
+      "description": "Diễn viên Mỹ sinh năm 1988, nổi tiếng với Girls, Get Out và M3GAN 2.0."
+    },
+    {
+      "name": "Amie Donald",
+      "description": "Diễn viên nhí New Zealand, đóng M3GAN trong M3GAN và M3GAN 2.0."
+    },
+    {
+      "name": "Amy Poehler",
+      "description": "Diễn viên Mỹ sinh năm 1971, nổi tiếng với Parks and Recreation và lồng tiếng Joy trong Inside Out 2."
+    },
+    {
+      "name": "Ana de Armas",
+      "description": "Diễn viên Cuba-Tây Ban Nha sinh năm 1988, nổi tiếng với Knives Out, No Time to Die và Ballerina."
+    },
+    {
+      "name": "Andrew Rannells",
+      "description": "Diễn viên Mỹ sinh năm 1978, nổi tiếng với The Book of Mormon và I Don't Understand You."
+    },
+    {
+      "name": "Andy García",
+      "description": "Diễn viên Mỹ gốc Cuba sinh năm 1956, nổi tiếng với The Godfather Part III và Eenie Meanie."
+    },
+    {
+      "name": "Ane Dahl Torp",
+      "description": "Diễn viên Na Uy sinh năm 1975, nổi bật với The Wave và The Ugly Stepsister."
+    },
+    {
+      "name": "Anjelica Huston",
+      "description": "Diễn viên Mỹ sinh năm 1951, đoạt Oscar với Prizzi's Honor và đóng trong Ballerina."
+    },
+    {
+      "name": "Anne Hathaway",
+      "description": "Diễn viên Mỹ sinh năm 1982, đoạt Oscar với Les Misérables và nổi tiếng trong Interstellar."
+    },
+    {
+      "name": "Anthony Ramos",
+      "description": "Diễn viên Mỹ sinh năm 1991, nổi tiếng với Hamilton, In the Heights và The Bad Guys 2."
+    },
+    {
+      "name": "Antje Traue",
+      "description": "Diễn viên Đức sinh năm 1981, nổi bật với Man of Steel và Fall for Me."
+    },
+    {
+      "name": "Antonie Formanová",
+      "description": "Diễn viên Séc, tham gia Borders of Love và các dự án địa phương."
+    },
+    {
+      "name": "Anya Taylor-Joy",
+      "description": "Diễn viên Anh-Mỹ sinh năm 1996, nổi tiếng với The Queen's Gambit và The Gorge."
+    },
+    {
+      "name": "Apple Dy",
+      "description": "Diễn viên Philippines, nổi bật trong Tuhog và phim địa phương."
+    },
+    {
+      "name": "Arden Cho",
+      "description": "Diễn viên Mỹ gốc Hàn sinh năm 1985, nổi tiếng với Teen Wolf và KPop Demon Hunters."
+    },
+    {
+      "name": "Arron Villaflor",
+      "description": "Diễn viên Philippines, tham gia Tuhog và các phim hành động địa phương."
+    },
+    {
+      "name": "Asha Banks",
+      "description": "Diễn viên trẻ Anh, đóng Noah trong My Fault: London."
+    },
+    {
+      "name": "Ashley Greene",
+      "description": "Diễn viên Mỹ sinh năm 1987, nổi tiếng với Twilight series và The Ritual."
+    },
+    {
+      "name": "Ashley Thomas",
+      "description": "Diễn viên Anh, nổi bật với Them, The Ipcress File và The Veteran."
+    },
+    {
+      "name": "Asia Argento",
+      "description": "Diễn viên Ý sinh năm 1975, nổi tiếng với xXx và Land of the Dead."
+    },
+    {
+      "name": "Aubrey Joseph",
+      "description": "Diễn viên Mỹ sinh năm 1997, nổi tiếng với Cloak & Dagger và Highest 2 Lowest."
+    },
+    {
+      "name": "Auliʻi Cravalho",
+      "description": "Diễn viên Mỹ sinh năm 2000, lồng tiếng Moana trong Moana và Moana 2."
+    },
+    {
+      "name": "Austin Abrams",
+      "description": "Diễn viên Mỹ sinh năm 1996, nổi bật trong Euphoria và Weapons."
+    },
+    {
+      "name": "Awkwafina",
+      "description": "Diễn viên và rapper Mỹ sinh năm 1988, nổi tiếng với Crazy Rich Asians và The Bad Guys 2."
+    },
+    {
+      "name": "Babloo Prithiveeraj",
+      "description": "Diễn viên Ấn Độ, tham gia Laila và phim Tamil-Telugu."
+    },
+    {
+      "name": "Ben Affleck",
+      "description": "Diễn viên Mỹ sinh năm 1972, đoạt Oscar với Argo và đóng Batman trong DCEU."
+    },
+    {
+      "name": "Ben Hardy",
+      "description": "Diễn viên Anh sinh năm 1991, nổi tiếng với Bohemian Rhapsody và The Conjuring: Last Rites."
+    },
+    {
+      "name": "Ben Kingsley",
+      "description": "Diễn viên Anh sinh năm 1943, đoạt Oscar với Gandhi và đóng trong The Thursday Murder Club."
+    },
+    {
+      "name": "Ben Schnetzer",
+      "description": "Diễn viên Mỹ sinh năm 1990, nổi bật với Pride và Swiped."
+    },
+    {
+      "name": "Ben Schwartz",
+      "description": "Diễn viên Mỹ sinh năm 1981, lồng tiếng Sonic trong Sonic the Hedgehog 3."
+    },
+    {
+      "name": "Ben Wang",
+      "description": "Diễn viên Mỹ, nổi bật với American Born Chinese và Karate Kid: Legends."
+    },
+    {
+      "name": "Benedict Wong",
+      "description": "Diễn viên Anh sinh năm 1970, nổi tiếng với Doctor Strange và Weapons."
+    },
+    {
+      "name": "Benicio del Toro",
+      "description": "Diễn viên Puerto Rico sinh năm 1967, đoạt Oscar với Traffic và đóng trong One Battle After Another."
+    },
+    {
+      "name": "Benjamin Joel Arcé",
+      "description": "Diễn viên, tham gia Hostile Takeover và các phim hành động."
+    },
+    {
+      "name": "Beritan Balcı",
+      "description": "Diễn viên Thổ Nhĩ Kỳ, nổi bật trong She Said Maybe và phim địa phương."
+    },
+    {
+      "name": "Bette Midler",
+      "description": "Diễn viên và ca sĩ Mỹ sinh năm 1945, nổi tiếng với Hocus Pocus và The Fabulous Four."
+    },
+    {
+      "name": "Bill Cobbs",
+      "description": "Diễn viên Mỹ sinh năm 1934, nổi bật trong Night at the Museum và The Ultimate Life (mất năm 2024)."
+    },
+    {
+      "name": "Billy Barratt",
+      "description": "Diễn viên trẻ Anh sinh năm 2007, nổi bật với Mary Poppins Returns và Bring Her Back."
+    },
+    {
+      "name": "Billy Campbell",
+      "description": "Diễn viên Mỹ sinh năm 1959, nổi tiếng với The Rocketeer và Trust."
+    },
+    {
+      "name": "Billy Magnussen",
+      "description": "Diễn viên Mỹ sinh năm 1985, nổi bật với Aladdin và Lilo & Stitch."
+    },
+    {
+      "name": "Billy Villeta",
+      "description": "Diễn viên Philippines, tham gia Tuhog và phim địa phương."
+    },
+    {
+      "name": "Bob Odenkirk",
+      "description": "Diễn viên Mỹ sinh năm 1962, nổi tiếng với Better Call Saul và Nobody 2."
+    },
+    {
+      "name": "Brad Garrett",
+      "description": "Diễn viên Mỹ sinh năm 1960, lồng tiếng trong Finding Nemo và Elio."
+    },
+    {
+      "name": "Brad Pitt",
+      "description": "Diễn viên Mỹ sinh năm 1963, huyền thoại với Fight Club và F1."
+    },
+    {
+      "name": "Brandon Moon",
+      "description": "Diễn viên trẻ, lồng tiếng trong Elio và các phim hoạt hình."
+    },
+    {
+      "name": "Brian Cox",
+      "description": "Diễn viên Scotland sinh năm 1946, nổi tiếng với Succession và The Veteran."
+    },
+    {
+      "name": "Brian Jordan Alvarez",
+      "description": "Diễn viên và nhà làm phim Mỹ sinh năm 1987, nổi bật với Jane the Virgin và M3GAN 2.0."
+    },
+    {
+      "name": "Brianna Hildebrand",
+      "description": "Diễn viên Mỹ sinh năm 1996, nổi tiếng với Deadpool và Osiris."
+    },
+    {
+      "name": "Bruce Altman",
+      "description": "Diễn viên Mỹ sinh năm 1955, tham gia Matchstick Men và The Home."
+    },
+    {
+      "name": "Bruno Núñez",
+      "description": "Diễn viên Tây Ban Nha, tham gia Sirāt và các phim châu Âu."
+    },
+    {
+      "name": "CCH Pounder",
+      "description": "Diễn viên Guyana-Mỹ sinh năm 1952, nổi tiếng với The Shield và The Naked Gun."
+    },
+    {
+      "name": "Caleb Landry Jones",
+      "description": "Diễn viên Mỹ sinh năm 1989, nổi bật với Get Out và Dracula: A Love Tale."
+    },
+    {
+      "name": "Carina Lau",
+      "description": "Diễn viên Hồng Kông sinh năm 1965, huyền thoại với Infernal Affairs và Detective Dee."
+    },
+    {
+      "name": "Carla Gugino",
+      "description": "Diễn viên Mỹ sinh năm 1971, nổi tiếng với Spy Kids và Heads of State."
+    },
+    {
+      "name": "Caro Daur",
+      "description": "Người mẫu và diễn viên Đức, tham gia She Said Maybe và các dự án thời trang."
+    },
+    {
+      "name": "Casey Affleck",
+      "description": "Diễn viên Mỹ sinh năm 1975, đoạt Oscar với Manchester by the Sea và Interstellar."
+    },
+    {
+      "name": "Celia Imrie",
+      "description": "Diễn viên Anh sinh năm 1952, nổi tiếng với Calendar Girls và The Thursday Murder Club."
+    },
+    {
+      "name": "Cha Woo-min",
+      "description": "Diễn viên Hàn Quốc, tham gia Love Untangled và các drama Hàn."
+    },
+    {
+      "name": "Charlette Wasita Hermenau",
+      "description": "Diễn viên Thái, nổi bật trong Love Untangled và phim địa phương."
+    },
+    {
+      "name": "Charlie Plummer",
+      "description": "Diễn viên Mỹ sinh năm 1999, nổi bật với Lean on Pete và The Long Walk."
+    },
+    {
+      "name": "Chase Infiniti",
+      "description": "Diễn viên trẻ, tham gia One Battle After Another và các vai thiếu nhi."
+    },
+    {
+      "name": "Chase Sui Wonders",
+      "description": "Diễn viên Mỹ sinh năm 1996, nổi bật với Bodies Bodies Bodies và I Know What You Did Last Summer."
+    },
+    {
+      "name": "Chen Duo-Yi",
+      "description": "Diễn viên Trung Quốc, tham gia Striking Rescue và phim hành động."
+    },
+    {
+      "name": "Chen Hao",
+      "description": "Diễn viên và lồng tiếng Trung Quốc, nổi bật trong Ne Zha."
+    },
+    {
+      "name": "Chen Muchi",
+      "description": "Diễn viên Trung Quốc, tham gia Creation of the Gods II và phim thần thoại."
+    },
+    {
+      "name": "Chingduang Duijkers",
+      "description": "Diễn viên Thái, tham gia Laila và phim địa phương."
+    },
+    {
+      "name": "Chiwetel Ejiofor",
+      "description": "Diễn viên Anh sinh năm 1977, đề cử Oscar với 12 Years a Slave và Venom: The Last Dance."
+    },
+    {
+      "name": "Chris Evans",
+      "description": "Diễn viên Mỹ sinh năm 1981, nổi tiếng với Captain America trong MCU và Swiped."
+    },
+    {
+      "name": "Chris Hemsworth",
+      "description": "Diễn viên Úc sinh năm 1983, nổi tiếng với Thor trong MCU và The Avengers."
+    },
+    {
+      "name": "Chris Sanders",
+      "description": "Đạo diễn và lồng tiếng Mỹ sinh năm 1962, nổi tiếng với Lilo & Stitch và Stitch trong phim."
+    },
+    {
+      "name": "Christian Bale",
+      "description": "Diễn viên Anh sinh năm 1974, nổi tiếng với Batman trong The Dark Knight và The Fighter."
+    },
+    {
+      "name": "Christian Howard",
+      "description": "Diễn viên Anh, nổi bật trong Street Fighter: Assassin's Fist và Night Carnage."
+    },
+    {
+      "name": "Christoph Hülsen",
+      "description": "Diễn viên Đức, tham gia Dead Bride và phim châu Âu."
+    },
+    {
+      "name": "Christoph Waltz",
+      "description": "Diễn viên Áo-Đức sinh năm 1956, đoạt hai Oscar với Inglourious Basterds và Dracula: A Love Tale."
+    },
+    {
+      "name": "Christopher Lloyd",
+      "description": "Diễn viên Mỹ sinh năm 1938, huyền thoại với Back to the Future và Nobody."
+    },
+    {
+      "name": "Ci Sha",
+      "description": "Diễn viên Trung Quốc, tham gia The Shadow's Edge và phim hành động."
+    },
+    {
+      "name": "Claes Bang",
+      "description": "Diễn viên Đan Mạch sinh năm 1967, nổi bật với The Square và Stockholm Bloodbath."
+    },
+    {
+      "name": "Clark Gregg",
+      "description": "Diễn viên và đạo diễn Mỹ sinh năm 1962, nổi tiếng với Phil Coulson trong MCU và War of the Worlds."
+    },
+    {
+      "name": "Cokey Falkow",
+      "description": "Diễn viên Nam Phi, tham gia A Working Man và các phim hành động."
+    },
+    {
+      "name": "Colin Farrell",
+      "description": "Diễn viên Ireland sinh năm 1976, nổi tiếng với In Bruges và A Big Bold Beautiful Journey."
+    },
+    {
+      "name": "Colin Hanks",
+      "description": "Diễn viên Mỹ sinh năm 1977, con trai Tom Hanks, tham gia Fargo và Nobody 2."
+    },
+    {
+      "name": "Colleen O'Shaughnessey",
+      "description": "Diễn viên lồng tiếng Mỹ, nổi bật với Tails trong Sonic the Hedgehog 3 và Digimon."
+    },
+    {
+      "name": "Connie Nielsen",
+      "description": "Diễn viên Đan Mạch-Mỹ sinh năm 1965, nổi tiếng với Gladiator và Nobody 2."
+    },
+    {
+      "name": "Connor Swindells",
+      "description": "Diễn viên Anh sinh năm 1996, nổi tiếng với Sex Education và William Tell."
+    },
+    {
+      "name": "Cooper Hoffman",
+      "description": "Diễn viên Mỹ sinh năm 2003, con trai Philip Seymour Hoffman, nổi bật với Licorice Pizza và The Long Walk."
+    },
+    {
+      "name": "Cory Oliver",
+      "description": "Diễn viên Mỹ, tham gia The Fabulous Four và các phim hài."
+    },
+    {
+      "name": "Craig Robinson",
+      "description": "Diễn viên Mỹ sinh năm 1971, nổi tiếng với The Office và The Bad Guys 2."
+    },
+    {
+      "name": "Craig T. Nelson",
+      "description": "Diễn viên Mỹ sinh năm 1944, lồng tiếng Mr. Incredible trong The Incredibles."
+    },
+    {
+      "name": "Cuba Gooding Jr.",
+      "description": "Diễn viên Mỹ sinh năm 1968, đoạt Oscar với Jerry Maguire và đóng trong A Line of Fire."
+    },
+    {
+      "name": "Cynthia Addai-Robinson",
+      "description": "Diễn viên Mỹ sinh năm 1985, nổi tiếng với Arrow và The Accountant 2."
+    },
+    {
+      "name": "Dafne Keen",
+      "description": "Diễn viên Tây Ban Nha-Anh sinh năm 2005, nổi tiếng với Logan và Deadpool & Wolverine."
+    },
+    {
+      "name": "Dakota Johnson",
+      "description": "Diễn viên Mỹ sinh năm 1989, nổi tiếng với Fifty Shades series và Materialists."
+    },
+    {
+      "name": "Damon Herriman",
+      "description": "Diễn viên Úc sinh năm 1970, nổi bật với Charles Manson trong Once Upon a Time in Hollywood và Together."
+    },
+    {
+      "name": "Damson Idris",
+      "description": "Diễn viên Anh sinh năm 1991, nổi tiếng với Snowfall và F1."
+    },
+    {
+      "name": "Dan Levy",
+      "description": "Diễn viên Canada sinh năm 1983, đoạt Emmy với Schitt's Creek và lồng tiếng trong Smurfs."
+    },
+    {
+      "name": "Dan Stevens",
+      "description": "Diễn viên Anh sinh năm 1982, nổi tiếng với Downton Abbey và The Ritual."
+    },
+    {
+      "name": "Daniel Radcliffe",
+      "description": "Diễn viên Anh sinh năm 1990, huyền thoại với Harry Potter và The Philosopher's Stone."
+    },
+    {
+      "name": "Danielle Brooks",
+      "description": "Diễn viên Mỹ sinh năm 1989, đề cử Oscar với The Color Purple và A Minecraft Movie."
+    },
+    {
+      "name": "Danny Huston",
+      "description": "Diễn viên Mỹ sinh năm 1962, nổi bật với The Aviator và The Naked Gun."
+    },
+    {
+      "name": "Dave Franco",
+      "description": "Diễn viên Mỹ sinh năm 1985, nổi tiếng với 21 Jump Street và Together."
+    },
+    {
+      "name": "David A.R. White",
+      "description": "Diễn viên và nhà sản xuất Mỹ sinh năm 1970, nổi tiếng với God's Not Dead series và A Line of Fire."
+    },
+    {
+      "name": "David Corenswet",
+      "description": "Diễn viên Mỹ sinh năm 1993, sắp đóng Superman trong Superman."
+    },
+    {
+      "name": "David Fane",
+      "description": "Diễn viên New Zealand, tham gia Moana 2 và các phim hoạt hình."
+    },
+    {
+      "name": "David Harbour",
+      "description": "Diễn viên Mỹ sinh năm 1975, nổi tiếng với Stranger Things và Thunderbolts*."
+    },
+    {
+      "name": "David Jonsson",
+      "description": "Diễn viên Anh, nổi bật với Industry và The Long Walk."
+    },
+    {
+      "name": "David Tennant",
+      "description": "Diễn viên Scotland sinh năm 1971, nổi tiếng với Doctor Who và The Thursday Murder Club."
+    },
+    {
+      "name": "Dawn Olivieri",
+      "description": "Diễn viên Mỹ sinh năm 1981, tham gia Bright và Hostile Takeover."
+    },
+    {
+      "name": "Dean Cain",
+      "description": "Diễn viên Mỹ sinh năm 1966, nổi tiếng với Lois & Clark và God's Not Dead: In God We Trust."
+    },
+    {
+      "name": "Denzel Washington",
+      "description": "Diễn viên Mỹ sinh năm 1954, đoạt hai Oscar với Training Day và Highest 2 Lowest."
+    },
+    {
+      "name": "Donald Cerrone",
+      "description": "Cựu võ sĩ UFC Mỹ, chuyển sang diễn xuất trong Prisoner of War."
+    },
+    {
+      "name": "Douglas Dean",
+      "description": "Diễn viên Mỹ, tham gia Dead Bride và các phim châu Âu."
+    },
+    {
+      "name": "Dwayne Johnson",
+      "description": "Diễn viên Mỹ sinh năm 1972, nổi tiếng với Jumanji và Moana 2."
+    },
+    {
+      "name": "Eason Hung",
+      "description": "Diễn viên, tham gia Striking Rescue và phim hành động châu Á."
+    },
+    {
+      "name": "Ebon Moss-Bachrach",
+      "description": "Diễn viên Mỹ sinh năm 1977, đoạt Emmy với The Bear và The Fantastic 4."
+    },
+    {
+      "name": "Eddie Murphy",
+      "description": "Diễn viên Mỹ sinh năm 1961, huyền thoại với Beverly Hills Cop và The Pickup."
+    },
+    {
+      "name": "Edi Gathegi",
+      "description": "Diễn viên Mỹ gốc Kenya sinh năm 1979, nổi tiếng với X-Men: First Class và Superman."
+    },
+    {
+      "name": "Edvin Ryding",
+      "description": "Diễn viên Thụy Điển sinh năm 2003, nổi bật với Young Royals và 28 Years Later."
+    },
+    {
+      "name": "Edward Norton",
+      "description": "Diễn viên Mỹ sinh năm 1969, nổi tiếng với Fight Club và American History X."
+    },
+    {
+      "name": "Eleonora Romandini",
+      "description": "Diễn viên Ý, tham gia I Don't Understand You và phim châu Âu."
+    },
+    {
+      "name": "Elijah Wright",
+      "description": "Diễn viên trẻ, tham gia Highest 2 Lowest và vai thiếu nhi."
+    },
+    {
+      "name": "Eliška Křenková",
+      "description": "Diễn viên Séc, nổi bật với Winter Flies và Borders of Love."
+    },
+    {
+      "name": "Ella Newton",
+      "description": "Diễn viên Úc, tham gia Dangerous Animals và các phim địa phương."
+    },
+    {
+      "name": "Ellie Bamber",
+      "description": "Diễn viên Anh sinh năm 1997, nổi bật với Nocturnal Animals và William Tell."
+    },
+    {
+      "name": "Emily Hampshire",
+      "description": "Diễn viên Canada sinh năm 1981, nổi tiếng với Schitt's Creek và Humane."
+    },
+    {
+      "name": "Emily Rudd",
+      "description": "Diễn viên Mỹ sinh năm 1993, nổi tiếng với Fear Street và Sea Change."
+    },
+    {
+      "name": "Emily Watson",
+      "description": "Diễn viên Anh sinh năm 1967, đề cử Oscar với Breaking the Waves và The Incredibles."
+    },
+    {
+      "name": "Emma Corrin",
+      "description": "Diễn viên Anh sinh năm 1995, nổi tiếng với The Crown và Deadpool & Wolverine."
+    },
+    {
+      "name": "Emma Myers",
+      "description": "Diễn viên Mỹ sinh năm 2002, nổi bật với Wednesday và A Minecraft Movie."
+    },
+    {
+      "name": "Emma Watson",
+      "description": "Diễn viên Anh sinh năm 1990, huyền thoại với Hermione trong Harry Potter."
+    },
+    {
+      "name": "Enva Lewis",
+      "description": "Diễn viên, tham gia My Fault: London và các dự án Anh."
+    },
+    {
+      "name": "Esai Morales",
+      "description": "Diễn viên Mỹ sinh năm 1962, nổi bật với La Bamba và Mission: Impossible."
+    },
+    {
+      "name": "Ethan Taylor",
+      "description": "Diễn viên Anh, tham gia Rob1n và phim kinh dị."
+    },
+    {
+      "name": "Eve Macklin",
+      "description": "Diễn viên, nổi bật trong My Fault: London và vai lãng mạn."
+    },
+    {
+      "name": "Fairouz Ai",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi tiếng với Jolyne Cujoh trong JoJo's Bizarre Adventure và Kaiju No. 8."
+    },
+    {
+      "name": "Fan Bingbing",
+      "description": "Diễn viên Trung Quốc sinh năm 1981, nổi tiếng với X-Men: Days of Future Past và The Ice Road: Vengeance."
+    },
+    {
+      "name": "Fei Ren",
+      "description": "Diễn viên Trung Quốc, tham gia Get Fast và phim truyền hình."
+    },
+    {
+      "name": "Flo Fagerli",
+      "description": "Diễn viên Na Uy trẻ, tham gia The Ugly Stepsister."
+    },
+    {
+      "name": "Florence Pugh",
+      "description": "Diễn viên Anh sinh năm 1996, nổi tiếng với Midsommar và Thunderbolts*."
+    },
+    {
+      "name": "Forrest Goodluck",
+      "description": "Diễn viên Mỹ bản địa sinh năm 1998, nổi bật với The Revenant và Trust."
+    },
+    {
+      "name": "Frances Fisher",
+      "description": "Diễn viên Mỹ sinh năm 1952, nổi tiếng với Titanic và The Wrong Paris."
+    },
+    {
+      "name": "Frances O'Connor",
+      "description": "Diễn viên Úc sinh năm 1967, nổi bật với A.I. Artificial Intelligence và The Conjuring 2."
+    },
+    {
+      "name": "Gabriel Byrne",
+      "description": "Diễn viên Ireland sinh năm 1950, nổi tiếng với The Usual Suspects và Ballerina."
+    },
+    {
+      "name": "Gabriel Guevara",
+      "description": "Diễn viên Tây Ban Nha sinh năm 2001, nổi tiếng với My Fault series."
+    },
+    {
+      "name": "Gabriel Howell",
+      "description": "Diễn viên Anh trẻ, tham gia How to Train Your Dragon và Bodies."
+    },
+    {
+      "name": "Garrett Wareing",
+      "description": "Diễn viên Mỹ, nổi bật với Boychoir và The Long Walk."
+    },
+    {
+      "name": "Gerard Butler",
+      "description": "Diễn viên Scotland sinh năm 1969, nổi tiếng với 300 và How to Train Your Dragon."
+    },
+    {
+      "name": "Gillian White",
+      "description": "Diễn viên Canada, nổi bật trong As Good as Dead và Take Back."
+    },
+    {
+      "name": "Golshifteh Farahani",
+      "description": "Diễn viên Iran sinh năm 1983, nổi tiếng với Paterson và William Tell."
+    },
+    {
+      "name": "Gong Myoung",
+      "description": "Diễn viên Hàn Quốc, tham gia Love Untangled và các drama."
+    },
+    {
+      "name": "Grace O'Sullivan",
+      "description": "Diễn viên trẻ, tham gia The Ice Road: Vengeance và vai thiếu nhi."
+    },
+    {
+      "name": "Guillaume de Tonquédec",
+      "description": "Diễn viên Pháp sinh năm 1966, nổi bật với What's in a Name? và Dracula: A Love Tale."
+    },
+    {
+      "name": "Hailee Steinfeld",
+      "description": "Diễn viên Mỹ sinh năm 1996, nổi tiếng với True Grit và Sinners."
+    },
+    {
+      "name": "Hamish Linklater",
+      "description": "Diễn viên Mỹ sinh năm 1976, nổi bật với Legion và A Big Bold Beautiful Journey."
+    },
+    {
+      "name": "Han Mo",
+      "description": "Diễn viên lồng tiếng Trung Quốc, nổi bật trong Ne Zha."
+    },
+    {
+      "name": "Hana Vagnerová",
+      "description": "Diễn viên Séc, tham gia Borders of Love và phim địa phương."
+    },
+    {
+      "name": "Hassie Harrison",
+      "description": "Diễn viên Mỹ, nổi bật với Yellowstone và Dangerous Animals."
+    },
+    {
+      "name": "Hayley Atwell",
+      "description": "Diễn viên Anh sinh năm 1982, nổi tiếng với Captain America và Mission: Impossible."
+    },
+    {
+      "name": "Heath Ledger",
+      "description": "Diễn viên Úc sinh năm 1979, đoạt Oscar với The Dark Knight (mất năm 2008)."
+    },
+    {
+      "name": "Helen Mirren",
+      "description": "Diễn viên Anh sinh năm 1945, đoạt Oscar với The Queen và The Thursday Murder Club."
+    },
+    {
+      "name": "Helena Bonham Carter",
+      "description": "Diễn viên Anh sinh năm 1966, nổi tiếng với Fight Club và Corpse Bride."
+    },
+    {
+      "name": "Henry Hunter Hall",
+      "description": "Diễn viên Mỹ, nổi bật trong When They See Us và War of the Worlds."
+    },
+    {
+      "name": "Hiro Shimono",
+      "description": "Diễn viên lồng tiếng Nhật Bản sinh năm 1980, nổi tiếng với Zenitsu trong Demon Slayer."
+    },
+    {
+      "name": "Holly Hunter",
+      "description": "Diễn viên Mỹ sinh năm 1958, đoạt Oscar với The Piano và The Incredibles."
+    },
+    {
+      "name": "Horacio García Rojas",
+      "description": "Diễn viên Mexico, nổi tiếng với Narcos: Mexico và Aztec Batman."
+    },
+    {
+      "name": "Hualālai Chung",
+      "description": "Diễn viên trẻ, lồng tiếng trong Moana 2 và phim hoạt hình."
+    },
+    {
+      "name": "Huang Bo",
+      "description": "Diễn viên Trung Quốc sinh năm 1974, nổi bật với Crazy Alien và Creation of the Gods II."
+    },
+    {
+      "name": "Hugh Jackman",
+      "description": "Diễn viên Úc sinh năm 1968, nổi tiếng với Wolverine trong Deadpool & Wolverine."
+    },
+    {
+      "name": "Humberto Busto",
+      "description": "Diễn viên Mexico, nổi bật với Amores Perros và Aztec Batman."
+    },
+    {
+      "name": "Ian McShane",
+      "description": "Diễn viên Anh sinh năm 1942, nổi tiếng với Deadwood và Ballerina."
+    },
+    {
+      "name": "Ice Cube",
+      "description": "Rapper và diễn viên Mỹ sinh năm 1969, nổi tiếng với Friday và War of the Worlds."
+    },
+    {
+      "name": "Idris Elba",
+      "description": "Diễn viên Anh sinh năm 1972, nổi tiếng với Luther và Sonic the Hedgehog 3."
+    },
+    {
+      "name": "Ilfenesh Hadera",
+      "description": "Diễn viên Mỹ sinh năm 1985, nổi bật với Billions và Highest 2 Lowest."
+    },
+    {
+      "name": "Iman Benson",
+      "description": "Diễn viên trẻ Mỹ sinh năm 2000, tham gia War of the Worlds và The Midnight Club."
+    },
+    {
+      "name": "Isac Calmroth",
+      "description": "Diễn viên Thụy Điển, tham gia The Ugly Stepsister và phim địa phương."
+    },
+    {
+      "name": "Isaiah Washington",
+      "description": "Diễn viên Mỹ sinh năm 1963, nổi tiếng với Grey's Anatomy và God's Not Dead: In God We Trust."
+    },
+    {
+      "name": "Iván Sánchez",
+      "description": "Diễn viên Tây Ban Nha sinh năm 1974, nổi tiếng với La Reina del Sur và My Fault."
+    },
+    {
+      "name": "J.K. Simmons",
+      "description": "Diễn viên Mỹ sinh năm 1955, đoạt Oscar với Whiplash và The Accountant 2."
+    },
+    {
+      "name": "JC Tan",
+      "description": "Diễn viên Philippines, tham gia Ligaw và phim địa phương."
+    },
+    {
+      "name": "JP Karliak",
+      "description": "Diễn viên lồng tiếng Mỹ, nổi bật trong Elio và phim hoạt hình."
+    },
+    {
+      "name": "Jack Black",
+      "description": "Diễn viên Mỹ sinh năm 1969, nổi tiếng với Kung Fu Panda và A Minecraft Movie."
+    },
+    {
+      "name": "Jack Kesy",
+      "description": "Diễn viên Mỹ sinh năm 1986, nổi bật với Hellboy và The Pickup."
+    },
+    {
+      "name": "Jack O'Connell",
+      "description": "Diễn viên Anh sinh năm 1990, nổi tiếng với Skins và Sinners."
+    },
+    {
+      "name": "Jackie Chan",
+      "description": "Diễn viên Hồng Kông sinh năm 1954, huyền thoại với Rush Hour và The Shadow's Edge."
+    },
+    {
+      "name": "Jackson White",
+      "description": "Diễn viên Mỹ sinh năm 1996, tham gia Swiped và Tell Me Lies."
+    },
+    {
+      "name": "Jakob Oftebro",
+      "description": "Diễn viên Na Uy sinh năm 1986, nổi bật với Kon-Tiki và Stockholm Bloodbath."
+    },
+    {
+      "name": "James Caan",
+      "description": "Diễn viên Mỹ sinh năm 1940, huyền thoại với The Godfather (mất năm 2022)."
+    },
+    {
+      "name": "James Clayton",
+      "description": "Diễn viên Úc, nổi bật trong Get Fast và phim độc lập."
+    },
+    {
+      "name": "James Corden",
+      "description": "Diễn viên Anh sinh năm 1978, nổi tiếng với The Late Late Show và Smurfs."
+    },
+    {
+      "name": "Jamie Lee Curtis",
+      "description": "Diễn viên Mỹ sinh năm 1958, huyền thoại với Halloween và Freakier Friday."
+    },
+    {
+      "name": "Jan Frycz",
+      "description": "Diễn viên Ba Lan, tham gia How I Became a Gangster và sân khấu."
+    },
+    {
+      "name": "Jared Abrahamson",
+      "description": "Diễn viên Canada, nổi bật với Travelers và Relay."
+    },
+    {
+      "name": "Jared Leto",
+      "description": "Diễn viên Mỹ sinh năm 1971, đoạt Oscar với Dallas Buyers Club và Fight Club."
+    },
+    {
+      "name": "Jarinporn Joonkiat",
+      "description": "Diễn viên Thái, nổi bật với The Whole Truth và Same Day with Someone."
+    },
+    {
+      "name": "Jason Flemyng",
+      "description": "Diễn viên Anh sinh năm 1966, nổi bật với Lock, Stock and Two Smoking Barrels và A Working Man."
+    },
+    {
+      "name": "Jason Lee",
+      "description": "Diễn viên Mỹ sinh năm 1970, nổi tiếng với My Name Is Earl và The Incredibles."
+    },
+    {
+      "name": "Jason Momoa",
+      "description": "Diễn viên Mỹ sinh năm 1979, nổi tiếng với Aquaman và A Minecraft Movie."
+    },
+    {
+      "name": "Jason Patric",
+      "description": "Diễn viên Mỹ sinh năm 1966, nổi bật với The Lost Boys và A Line of Fire."
+    },
+    {
+      "name": "Jason Statham",
+      "description": "Diễn viên Anh sinh năm 1967, huyền thoại hành động với The Transporter và A Working Man."
+    },
+    {
+      "name": "Javier Bardem",
+      "description": "Diễn viên Tây Ban Nha sinh năm 1969, đoạt Oscar với No Country for Old Men và F1."
+    },
+    {
+      "name": "Jay Baruchel",
+      "description": "Diễn viên Canada sinh năm 1982, nổi tiếng với How to Train Your Dragon và Humane."
+    },
+    {
+      "name": "Jazlyn Nicolette Sward",
+      "description": "Diễn viên Mỹ, tham gia Night Carnage và phim kinh dị."
+    },
+    {
+      "name": "Jeffrey Wright",
+      "description": "Diễn viên Mỹ sinh năm 1965, đề cử Oscar với American Fiction và Highest 2 Lowest."
+    },
+    {
+      "name": "Jenn Rosa",
+      "description": "Diễn viên Philippines, nổi bật trong Maalikaya và Boss Ma'am."
+    },
+    {
+      "name": "Jenna Davis",
+      "description": "Diễn viên lồng tiếng Mỹ sinh năm 2004, nổi tiếng với M3GAN trong M3GAN 2.0."
+    },
+    {
+      "name": "Jennifer Grant",
+      "description": "Diễn viên Mỹ sinh năm 1966, con gái Cary Grant, tham gia A Big Bold Beautiful Journey."
+    },
+    {
+      "name": "Jennifer Mischiati",
+      "description": "Diễn viên Ý, nổi bật trong Dead Bride và phim kinh dị."
+    },
+    {
+      "name": "Jermaine Fowler",
+      "description": "Diễn viên Mỹ sinh năm 1988, nổi tiếng với Coming 2 America và Eenie Meanie."
+    },
+    {
+      "name": "Jessica Chastain",
+      "description": "Diễn viên Mỹ sinh năm 1977, đoạt Oscar với The Eyes of Tammy Faye và Interstellar."
+    },
+    {
+      "name": "Ji-young Yoo",
+      "description": "Diễn viên Hàn Quốc, nổi bật với The Glory và KPop Demon Hunters."
+    },
+    {
+      "name": "Jim Carrey",
+      "description": "Diễn viên Canada-Mỹ sinh năm 1962, huyền thoại với The Mask và Sonic the Hedgehog 3."
+    },
+    {
+      "name": "Jim Jefferies",
+      "description": "Danh hài Úc sinh năm 1977, tham gia HIM và các show hài."
+    },
+    {
+      "name": "Jodi Garcia",
+      "description": "Diễn viên Philippines, tham gia Ligaw và phim địa phương."
+    },
+    {
+      "name": "Jodie Comer",
+      "description": "Diễn viên Anh sinh năm 1993, đoạt Emmy với Killing Eve và 28 Years Later."
+    },
+    {
+      "name": "Joey King",
+      "description": "Diễn viên Mỹ sinh năm 1999, nổi tiếng với The Kissing Booth và The Conjuring."
+    },
+    {
+      "name": "John Cena",
+      "description": "Diễn viên và đô vật Mỹ sinh năm 1977, nổi tiếng với Fast & Furious và Heads of State."
+    },
+    {
+      "name": "John Glover",
+      "description": "Diễn viên Mỹ sinh năm 1944, nổi bật với Smallville và The Home."
+    },
+    {
+      "name": "John Ortiz",
+      "description": "Diễn viên Mỹ sinh năm 1968, nổi tiếng với American Fiction và Nobody 2."
+    },
+    {
+      "name": "Johnny Depp",
+      "description": "Diễn viên Mỹ sinh năm 1963, huyền thoại với Pirates of the Caribbean và Corpse Bride."
+    },
+    {
+      "name": "Joko Diaz",
+      "description": "Diễn viên Philippines, nổi bật trong phim hành động như Tuhog."
+    },
+    {
+      "name": "Jon Bernthal",
+      "description": "Diễn viên Mỹ sinh năm 1976, nổi tiếng với The Punisher và The Accountant 2."
+    },
+    {
+      "name": "Jonah Hauer-King",
+      "description": "Diễn viên Anh sinh năm 1995, nổi tiếng với The Little Mermaid và I Know What You Did Last Summer."
+    },
+    {
+      "name": "Jonah Wren Phillips",
+      "description": "Diễn viên trẻ Úc, tham gia Bring Her Back."
+    },
+    {
+      "name": "Jonathan Bailey",
+      "description": "Diễn viên Anh sinh năm 1988, nổi tiếng với Bridgerton và Jurassic World Rebirth."
+    },
+    {
+      "name": "Jorge R. Gutierrez",
+      "description": "Đạo diễn Mexico sinh năm 1975, nổi tiếng với The Book of Life và Aztec Batman."
+    },
+    {
+      "name": "Joseph",
+      "description": "Diễn viên lồng tiếng, tham gia Ne Zha (thông tin hạn chế, có thể là tên nghệ danh)."
+    },
+    {
+      "name": "Joseph Quinn",
+      "description": "Diễn viên Anh sinh năm 1994, nổi tiếng với Stranger Things và The Fantastic 4."
+    },
+    {
+      "name": "Josh Brolin",
+      "description": "Diễn viên Mỹ sinh năm 1968, nổi tiếng với Thanos trong Avengers và Weapons."
+    },
+    {
+      "name": "Josh Heuston",
+      "description": "Diễn viên Úc, tham gia Dangerous Animals và phim địa phương."
+    },
+    {
+      "name": "Joshua Jackson",
+      "description": "Diễn viên Canada sinh năm 1978, nổi tiếng với Dawson's Creek và Karate Kid: Legends."
+    },
+    {
+      "name": "Joshua Liam Herderson",
+      "description": "Diễn viên, tham gia Sirāt và các phim châu Âu."
+    },
+    {
+      "name": "Julia Butters",
+      "description": "Diễn viên trẻ Mỹ sinh năm 2009, nổi bật với Once Upon a Time in Hollywood và Freakier Friday."
+    },
+    {
+      "name": "Julia Fox",
+      "description": "Diễn viên Mỹ sinh năm 1990, nổi tiếng với Uncut Gems và HIM."
+    },
+    {
+      "name": "Julia Garner",
+      "description": "Diễn viên Mỹ sinh năm 1994, đoạt Emmy với Ozark và Weapons."
+    },
+    {
+      "name": "Julia Louis-Dreyfus",
+      "description": "Diễn viên Mỹ sinh năm 1961, đoạt nhiều Emmy với Veep và Thunderbolts*."
+    },
+    {
+      "name": "Julian Hilliard",
+      "description": "Diễn viên trẻ Mỹ, nổi bật với WandaVision và The Conjuring: The Devil Made Me Do It."
+    },
+    {
+      "name": "Julieta Díaz",
+      "description": "Diễn viên Argentina sinh năm 1977, nổi tiếng với The Custodian và Gunman."
+    },
+    {
+      "name": "Jun",
+      "description": "Diễn viên Trung Quốc, tham gia The Shadow's Edge (thông tin hạn chế)."
+    },
+    {
+      "name": "Juno Temple",
+      "description": "Diễn viên Anh sinh năm 1989, đoạt Emmy với Ted Lasso và Venom: The Last Dance."
+    },
+    {
+      "name": "Kaitlyn Santa Juana",
+      "description": "Diễn viên Canada, nổi bật với The Good Doctor và Final Destination Bloodlines."
+    },
+    {
+      "name": "Kang Mi-na",
+      "description": "Diễn viên Hàn Quốc, tham gia Love Untangled và Moonshine."
+    },
+    {
+      "name": "Karen Lopez",
+      "description": "Diễn viên Philippines, tham gia Maalikaya và phim địa phương."
+    },
+    {
+      "name": "Karl Glusman",
+      "description": "Diễn viên Mỹ, nổi bật với Nocturnal Animals và Eenie Meanie."
+    },
+    {
+      "name": "Karl Richmond",
+      "description": "Diễn viên Úc, tham gia Together và phim hành động."
+    },
+    {
+      "name": "Katarina Leigh Waters",
+      "description": "Võ sĩ và diễn viên Anh sinh năm 1980, nổi tiếng với WWE và Night Carnage."
+    },
+    {
+      "name": "Katrina Bowden",
+      "description": "Diễn viên Mỹ sinh năm 1988, nổi tiếng với 30 Rock và A Line of Fire."
+    },
+    {
+      "name": "Keanu Reeves",
+      "description": "Diễn viên Canada sinh năm 1964, huyền thoại với The Matrix, John Wick và Ballerina."
+    },
+    {
+      "name": "Keenan Tracey",
+      "description": "Diễn viên Canada, tham gia Sea Change và các phim truyền hình."
+    },
+    {
+      "name": "Keith L. Williams",
+      "description": "Diễn viên trẻ Mỹ sinh năm 2007, nổi bật với Good Boys và Secret Headquarters."
+    },
+    {
+      "name": "Keke Palmer",
+      "description": "Diễn viên Mỹ sinh năm 1993, nổi tiếng với Nope và The Pickup."
+    },
+    {
+      "name": "Ken Lok Tat-Wah",
+      "description": "Diễn viên Hồng Kông, tham gia Anaconda và phim hành động."
+    },
+    {
+      "name": "Kengo Kawanishi",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi bật trong Kaiju No. 8 và March Comes in Like a Lion."
+    },
+    {
+      "name": "Kensington Tallman",
+      "description": "Diễn viên trẻ Mỹ, lồng tiếng Riley trong Inside Out 2."
+    },
+    {
+      "name": "Kerry Condon",
+      "description": "Diễn viên Ireland sinh năm 1983, đề cử Oscar với The Banshees of Inisherin và F1."
+    },
+    {
+      "name": "Kier Legaspi",
+      "description": "Diễn viên Philippines, tham gia Tuhog và phim địa phương."
+    },
+    {
+      "name": "Kikunosuke Toya",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi bật với Denji trong Chainsaw Man - The Movie: Reze Arc."
+    },
+    {
+      "name": "Kris Phillips",
+      "description": "Diễn viên Mỹ-Trung, tham gia Creation of the Gods II và phim Trung Quốc."
+    },
+    {
+      "name": "LaMonica Garrett",
+      "description": "Diễn viên Mỹ sinh năm 1975, nổi bật với 1883 và Osiris."
+    },
+    {
+      "name": "Lauren Esposito",
+      "description": "Diễn viên Úc trẻ, nổi bật với The Conjuring 2 và phim kinh dị."
+    },
+    {
+      "name": "Lauryn Licari",
+      "description": "Diễn viên trẻ, tham gia Unknown Number: The High School Catfish."
+    },
+    {
+      "name": "Lea Myren",
+      "description": "Diễn viên Na Uy, nổi bật trong The Ugly Stepsister và sân khấu."
+    },
+    {
+      "name": "Lee Majdoub",
+      "description": "Diễn viên Canada sinh năm 1982, nổi tiếng với The 100 và Get Fast."
+    },
+    {
+      "name": "Lee Meriwether",
+      "description": "Diễn viên Mỹ sinh năm 1935, nổi tiếng với Batman TV series và The Ultimate Life."
+    },
+    {
+      "name": "Leona Clarke",
+      "description": "Diễn viên trẻ Anh, tham gia Rob1n và phim kinh dị."
+    },
+    {
+      "name": "Leonardo DiCaprio",
+      "description": "Diễn viên Mỹ sinh năm 1974, đoạt Oscar với The Revenant và One Battle After Another."
+    },
+    {
+      "name": "Lewis Pullman",
+      "description": "Diễn viên Mỹ sinh năm 1993, con trai Bill Pullman, nổi bật với Top Gun: Maverick và Thunderbolts*."
+    },
+    {
+      "name": "Liam Greinke",
+      "description": "Diễn viên Úc trẻ, tham gia Dangerous Animals."
+    },
+    {
+      "name": "Liam Neeson",
+      "description": "Diễn viên Bắc Ireland sinh năm 1952, huyền thoại với Taken và The Naked Gun."
+    },
+    {
+      "name": "Lili Taylor",
+      "description": "Diễn viên Mỹ sinh năm 1967, nổi bật với The Conjuring và Mystic Pizza."
+    },
+    {
+      "name": "Lily James",
+      "description": "Diễn viên Anh sinh năm 1989, nổi tiếng với Cinderella và Swiped."
+    },
+    {
+      "name": "Lin Gengxin",
+      "description": "Diễn viên Trung Quốc sinh năm 1988, nổi tiếng với Scarlet Heart và Detective Dee."
+    },
+    {
+      "name": "Linda Hamilton",
+      "description": "Diễn viên Mỹ sinh năm 1956, huyền thoại với Terminator series và Osiris."
+    },
+    {
+      "name": "Lindsay Lohan",
+      "description": "Diễn viên Mỹ sinh năm 1986, nổi tiếng với Mean Girls và Freakier Friday."
+    },
+    {
+      "name": "Liza Lapira",
+      "description": "Diễn viên Mỹ sinh năm 1981, nổi bật với 21 và Inside Out 2."
+    },
+    {
+      "name": "Logan Bartholomew",
+      "description": "Diễn viên Mỹ, nổi bật với Love's Enduring Promise và The Ultimate Life."
+    },
+    {
+      "name": "Lou Diamond Phillips",
+      "description": "Diễn viên Mỹ sinh năm 1962, nổi tiếng với La Bamba và Get Fast."
+    },
+    {
+      "name": "Louis Mandylor",
+      "description": "Diễn viên Úc-Mỹ sinh năm 1966, nổi tiếng với My Big Fat Greek Wedding và As Good as Dead."
+    },
+    {
+      "name": "Lu Qi",
+      "description": "Diễn viên lồng tiếng Trung Quốc, nổi bật trong Ne Zha."
+    },
+    {
+      "name": "Lu Yanting",
+      "description": "Diễn viên lồng tiếng Trung Quốc, nổi tiếng với Nezha trong Ne Zha."
+    },
+    {
+      "name": "Luke James",
+      "description": "Diễn viên và ca sĩ Mỹ, tham gia Rob1n và phim kinh dị."
+    },
+    {
+      "name": "Luke Pasqualino",
+      "description": "Diễn viên Anh sinh năm 1990, nổi bật với Skins và Red Sonja."
+    },
+    {
+      "name": "Ma Sichun",
+      "description": "Diễn viên Trung Quốc sinh năm 1988, đoạt giải với Soul Mate và Detective Dee."
+    },
+    {
+      "name": "Macy Johnston",
+      "description": "Diễn viên trẻ, tham gia Unknown Number: The High School Catfish."
+    },
+    {
+      "name": "Madelyn Cline",
+      "description": "Diễn viên Mỹ sinh năm 1997, nổi bật với Outer Banks và I Know What You Did Last Summer."
+    },
+    {
+      "name": "Madison Pettis",
+      "description": "Diễn viên Mỹ sinh năm 1998, nổi tiếng với Cory in the House và The Wrong Paris."
+    },
+    {
+      "name": "Madison Wolfe",
+      "description": "Diễn viên Mỹ sinh năm 2002, nổi bật với The Conjuring 2 và I Kill Giants."
+    },
+    {
+      "name": "Maggie Gyllenhaal",
+      "description": "Diễn viên Mỹ sinh năm 1977, đề cử Oscar với Crazy Heart và The Dark Knight."
+    },
+    {
+      "name": "Mahershala Ali",
+      "description": "Diễn viên Mỹ sinh năm 1974, đoạt hai Oscar với Moonlight và Jurassic World Rebirth."
+    },
+    {
+      "name": "Maia Kealoha",
+      "description": "Diễn viên trẻ Hawaii, đóng Lilo trong Lilo & Stitch live-action."
+    },
+    {
+      "name": "Maite Lanata",
+      "description": "Diễn viên Argentina sinh năm 2000, nổi bật với 100 Days to Fall in Love và Gunman."
+    },
+    {
+      "name": "Manuel Garcia-Rulfo",
+      "description": "Diễn viên Mexico sinh năm 1981, nổi tiếng với The Lincoln Lawyer và Jurassic World Rebirth."
+    },
+    {
+      "name": "Marc Maron",
+      "description": "Diễn viên và danh hài Mỹ sinh năm 1963, nổi tiếng với GLOW và The Bad Guys 2."
+    },
+    {
+      "name": "Marcin Kowalczyk",
+      "description": "Diễn viên Ba Lan, nổi bật với You Are God và How I Became a Gangster."
+    },
+    {
+      "name": "Marcus Thomas",
+      "description": "Diễn viên Bỉ-Mỹ, tham gia The Ice Road: Vengeance và Noel."
+    },
+    {
+      "name": "Margot Robbie",
+      "description": "Diễn viên Úc sinh năm 1990, nổi tiếng với Harley Quinn và A Big Bold Beautiful Journey."
+    },
+    {
+      "name": "Maria Dizzia",
+      "description": "Diễn viên Mỹ sinh năm 1974, nổi bật với Orange Is the New Black và Sea Change."
+    },
+    {
+      "name": "Mariano Torre",
+      "description": "Diễn viên Argentina, nổi bật trong Gunman và các vở kịch."
+    },
+    {
+      "name": "Marin Ireland",
+      "description": "Diễn viên Mỹ sinh năm 1979, tham gia The Umbrella Academy và Materialists."
+    },
+    {
+      "name": "Mark Chao",
+      "description": "Diễn viên Đài Loan sinh năm 1984, nổi tiếng với Detective Dee series."
+    },
+    {
+      "name": "Mark Harmon",
+      "description": "Diễn viên Mỹ sinh năm 1951, nổi tiếng với NCIS và Freakier Friday."
+    },
+    {
+      "name": "Mark Ruffalo",
+      "description": "Diễn viên Mỹ sinh năm 1967, nổi tiếng với Hulk trong Avengers và The Avengers."
+    },
+    {
+      "name": "Marlon Brando",
+      "description": "Diễn viên Mỹ huyền thoại sinh năm 1924, đoạt Oscar với The Godfather (mất năm 2004)."
+    },
+    {
+      "name": "Marlon Wayans",
+      "description": "Diễn viên Mỹ sinh năm 1972, nổi tiếng với Scary Movie và HIM."
+    },
+    {
+      "name": "Marta Hazas",
+      "description": "Diễn viên Tây Ban Nha sinh năm 1977, nổi tiếng với Velvet và My Fault."
+    },
+    {
+      "name": "Martin Hofmann",
+      "description": "Diễn viên Séc, tham gia Borders of Love và phim địa phương."
+    },
+    {
+      "name": "Marton Csokas",
+      "description": "Diễn viên New Zealand sinh năm 1966, nổi bật với The Lord of the Rings và xXx."
+    },
+    {
+      "name": "Masaya Fukunishi",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi bật với Kafka trong Kaiju No. 8."
+    },
+    {
+      "name": "Mason Thames",
+      "description": "Diễn viên trẻ Mỹ sinh năm 2007, nổi bật với The Black Phone và How to Train Your Dragon."
+    },
+    {
+      "name": "Matilda De Angelis",
+      "description": "Diễn viên Ý sinh năm 1995, nổi bật với The Undoing và Dracula: A Love Tale."
+    },
+    {
+      "name": "Matilda Lutz",
+      "description": "Diễn viên Ý sinh năm 1992, nổi tiếng với Rings và Red Sonja."
+    },
+    {
+      "name": "Matthew Broome",
+      "description": "Diễn viên Anh trẻ, tham gia My Fault: London."
+    },
+    {
+      "name": "Matthew Macfadyen",
+      "description": "Diễn viên Anh sinh năm 1974, nổi tiếng với Succession và Deadpool & Wolverine."
+    },
+    {
+      "name": "Matthew McConaughey",
+      "description": "Diễn viên Mỹ sinh năm 1969, đoạt Oscar với Dallas Buyers Club và Interstellar."
+    },
+    {
+      "name": "Matyáš Řezníček",
+      "description": "Diễn viên Séc, tham gia Borders of Love và sân khấu."
+    },
+    {
+      "name": "Max Martini",
+      "description": "Diễn viên Mỹ sinh năm 1969, nổi bật với Pacific Rim và Osiris."
+    },
+    {
+      "name": "Maximilian Osinski",
+      "description": "Diễn viên Ba Lan-Mỹ, tham gia Ted Lasso và A Working Man."
+    },
+    {
+      "name": "May Hong",
+      "description": "Diễn viên Mỹ gốc Việt, tham gia KPop Demon Hunters."
+    },
+    {
+      "name": "Maya Hawke",
+      "description": "Diễn viên Mỹ sinh năm 1998, nổi tiếng với Stranger Things và Inside Out 2."
+    },
+    {
+      "name": "Meat Loaf",
+      "description": "Ca sĩ và diễn viên Mỹ sinh năm 1947, nổi tiếng với Bat Out of Hell và Fight Club (mất năm 2022)."
+    },
+    {
+      "name": "Megan Mullally",
+      "description": "Diễn viên Mỹ sinh năm 1958, đoạt Emmy với Will & Grace và The Fabulous Four."
+    },
+    {
+      "name": "Merab Ninidze",
+      "description": "Diễn viên Georgia, nổi bật trong Bridge of Spies và A Working Man."
+    },
+    {
+      "name": "Meral Perin",
+      "description": "Diễn viên Thổ Nhĩ Kỳ, tham gia She Said Maybe và phim địa phương."
+    },
+    {
+      "name": "Metinee Kingpayome",
+      "description": "Diễn viên và người mẫu Thái, nổi bật với Love Untangled và các cuộc thi sắc đẹp."
+    },
+    {
+      "name": "Mia Morrissey",
+      "description": "Diễn viên Úc, tham gia Together và phim kinh dị."
+    },
+    {
+      "name": "Mia Tomlinson",
+      "description": "Diễn viên trẻ Anh, nổi bật trong The Conjuring: Last Rites."
+    },
+    {
+      "name": "Michael B. Jordan",
+      "description": "Diễn viên Mỹ sinh năm 1987, nổi tiếng với Black Panther và Sinners."
+    },
+    {
+      "name": "Michael Bisping",
+      "description": "Cựu võ sĩ UFC Anh sinh năm 1979, đóng trong Red Sonja và xXx."
+    },
+    {
+      "name": "Michael Caine",
+      "description": "Diễn viên Anh sinh năm 1933, huyền thoại với The Dark Knight và Interstellar."
+    },
+    {
+      "name": "Michael Copon",
+      "description": "Diễn viên Mỹ sinh năm 1982, nổi tiếng với Power Rangers và As Good as Dead."
+    },
+    {
+      "name": "Michael Irby",
+      "description": "Diễn viên Mỹ sinh năm 1972, nổi bật với Taken và Osiris."
+    },
+    {
+      "name": "Michael Ironside",
+      "description": "Diễn viên Canada sinh năm 1950, nổi tiếng với Total Recall và Nobody."
+    },
+    {
+      "name": "Michael Jai White",
+      "description": "Diễn viên và võ sĩ Mỹ sinh năm 1967, nổi tiếng với Spawn và Hostile Takeover."
+    },
+    {
+      "name": "Michael Peña",
+      "description": "Diễn viên Mỹ sinh năm 1976, nổi tiếng với Ant-Man và Secret Headquarters."
+    },
+    {
+      "name": "Michael Rene Walton",
+      "description": "Diễn viên, tham gia Prisoner of War và phim hành động."
+    },
+    {
+      "name": "Michael Roof",
+      "description": "Diễn viên Mỹ, nổi bật trong xXx (mất năm 2005)."
+    },
+    {
+      "name": "Michael Segal",
+      "description": "Diễn viên Ý, tham gia Dead Bride và phim kinh dị."
+    },
+    {
+      "name": "Michaela Longden",
+      "description": "Diễn viên Anh, nổi bật trong Rob1n và phim kinh dị."
+    },
+    {
+      "name": "Michelle Rodriguez",
+      "description": "Diễn viên Mỹ sinh năm 1978, nổi tiếng với Fast & Furious và Avatar."
+    },
+    {
+      "name": "Mike Ferguson",
+      "description": "Diễn viên Mỹ, tham gia Night Carnage và phim kinh dị hành động."
+    },
+    {
+      "name": "Mikkel Boe Følsgaard",
+      "description": "Diễn viên Đan Mạch sinh năm 1984, nổi tiếng với A Royal Affair và Stockholm Bloodbath."
+    },
+    {
+      "name": "Miles Caton",
+      "description": "Diễn viên trẻ, tham gia Bring Her Back và vai thiếu nhi."
+    },
+    {
+      "name": "Miles Teller",
+      "description": "Diễn viên Mỹ sinh năm 1987, nổi tiếng với Whiplash và The Gorge."
+    },
+    {
+      "name": "Ming-Na Wen",
+      "description": "Diễn viên Mỹ-Trung sinh năm 1963, nổi tiếng với Mulan và Karate Kid: Legends."
+    },
+    {
+      "name": "Miranda Cosgrove",
+      "description": "Diễn viên Mỹ sinh năm 1993, nổi tiếng với iCarly và The Wrong Paris."
+    },
+    {
+      "name": "Mischa Heywood",
+      "description": "Diễn viên Úc, tham gia Bring Her Back và phim địa phương."
+    },
+    {
+      "name": "Momona Tamada",
+      "description": "Diễn viên Canada sinh năm 2006, nổi bật với The Baby-Sitters Club và Secret Headquarters."
+    },
+    {
+      "name": "Morgan Spector",
+      "description": "Diễn viên Mỹ sinh năm 1980, nổi bật với The Gilded Age và I Don't Understand You."
+    },
+    {
+      "name": "Mugga",
+      "description": "Diễn viên Mỹ, tham gia Orange Is the New Black và The Home."
+    },
+    {
+      "name": "Myha'la",
+      "description": "Diễn viên Mỹ sinh năm 1996, nổi bật với Industry và Swiped."
+    },
+    {
+      "name": "Nachat Juntapun",
+      "description": "Diễn viên Thái, tham gia Laila và phim địa phương."
+    },
+    {
+      "name": "Nashi",
+      "description": "Diễn viên trẻ Trung Quốc, lồng tiếng trong Creation of the Gods II."
+    },
+    {
+      "name": "Natalia Siwiec",
+      "description": "Người mẫu và diễn viên Ba Lan, tham gia How I Became a Gangster."
+    },
+    {
+      "name": "Natalia Szroeder",
+      "description": "Ca sĩ và diễn viên Ba Lan, nổi bật trong How I Became a Gangster."
+    },
+    {
+      "name": "Nathan Fillion",
+      "description": "Diễn viên Canada-Mỹ sinh năm 1971, nổi tiếng với Castle và Superman."
+    },
+    {
+      "name": "Natsuki Hanae",
+      "description": "Diễn viên lồng tiếng Nhật Bản sinh năm 1991, nổi tiếng với Tanjiro trong Demon Slayer."
+    },
+    {
+      "name": "Nicholas Hoult",
+      "description": "Diễn viên Anh sinh năm 1989, nổi tiếng với X-Men và Superman."
+    },
+    {
+      "name": "Nick Frost",
+      "description": "Diễn viên Anh sinh năm 1972, nổi tiếng với Shaun of the Dead và How to Train Your Dragon."
+    },
+    {
+      "name": "Nick Kroll",
+      "description": "Diễn viên Mỹ sinh năm 1978, nổi tiếng với Big Mouth và Relay."
+    },
+    {
+      "name": "Nick Offerman",
+      "description": "Diễn viên Mỹ sinh năm 1970, nổi tiếng với Parks and Recreation và Smurfs."
+    },
+    {
+      "name": "Nico Parker",
+      "description": "Diễn viên Anh sinh năm 2004, nổi bật với Dumbo và How to Train Your Dragon."
+    },
+    {
+      "name": "Nicole Wallace",
+      "description": "Diễn viên Tây Ban Nha sinh năm 2002, nổi tiếng với My Fault và Skam España."
+    },
+    {
+      "name": "Nita Xia",
+      "description": "Diễn viên Trung Quốc, tham gia Anaconda và phim hành động."
+    },
+    {
+      "name": "Nunzia Schiano",
+      "description": "Diễn viên Ý, nổi bật trong I Don't Understand You và phim châu Âu."
+    },
+    {
+      "name": "Omar Chaparro",
+      "description": "Diễn viên Mexico sinh năm 1974, nổi tiếng với No Manches Frida và Aztec Batman."
+    },
+    {
+      "name": "Ophaphoom Chitapan",
+      "description": "Diễn viên Thái, tham gia Laila và phim địa phương."
+    },
+    {
+      "name": "Owen McKenny",
+      "description": "Diễn viên trẻ, tham gia Unknown Number: The High School Catfish."
+    },
+    {
+      "name": "Owen Patrick Joyner",
+      "description": "Diễn viên Mỹ sinh năm 2000, nổi bật với Knight Squad và Final Destination Bloodlines."
+    },
+    {
+      "name": "Owen Wilson",
+      "description": "Diễn viên Mỹ sinh năm 1968, nổi tiếng với Wedding Crashers và Secret Headquarters."
+    },
+    {
+      "name": "Paddy Considine",
+      "description": "Diễn viên Anh sinh năm 1973, nổi tiếng với Hot Fuzz và Heads of State."
+    },
+    {
+      "name": "Pamela Anderson",
+      "description": "Diễn viên Canada sinh năm 1967, nổi tiếng với Baywatch và The Naked Gun."
+    },
+    {
+      "name": "Patricia Heaton",
+      "description": "Diễn viên Mỹ sinh năm 1958, nổi tiếng với Everybody Loves Raymond và The Ritual."
+    },
+    {
+      "name": "Patrick Wilson",
+      "description": "Diễn viên Mỹ sinh năm 1973, nổi tiếng với The Conjuring series."
+    },
+    {
+      "name": "Paul Che Biu-Law",
+      "description": "Diễn viên Hồng Kông, tham gia Anaconda và phim hành động."
+    },
+    {
+      "name": "Paul Walter Hauser",
+      "description": "Diễn viên Mỹ sinh năm 1986, đoạt Emmy với Black Bird và The Naked Gun."
+    },
+    {
+      "name": "Paul Whitehouse",
+      "description": "Diễn viên Anh sinh năm 1958, nổi tiếng với The Fast Show và Corpse Bride."
+    },
+    {
+      "name": "Pedro Pascal",
+      "description": "Diễn viên Chile-Mỹ sinh năm 1975, nổi tiếng với The Mandalorian và The Fantastic 4."
+    },
+    {
+      "name": "Petchtai Wongkamlao",
+      "description": "Diễn viên Thái sinh năm 1965, nổi tiếng với Ong-Bak và Laila."
+    },
+    {
+      "name": "Pete Davidson",
+      "description": "Diễn viên Mỹ sinh năm 1993, nổi tiếng với SNL và The Pickup."
+    },
+    {
+      "name": "Peter Fonda",
+      "description": "Diễn viên Mỹ sinh năm 1940, huyền thoại với Easy Rider (mất năm 2019)."
+    },
+    {
+      "name": "Peter Mensah",
+      "description": "Diễn viên Ghana-Anh sinh năm 1959, nổi bật với 300 và Trust."
+    },
+    {
+      "name": "Peter Shinkoda",
+      "description": "Diễn viên Canada, tham gia Daredevil và Prisoner of War."
+    },
+    {
+      "name": "Philip Keung Ho-Man",
+      "description": "Diễn viên Hồng Kông, nổi bật với Trivisa và Striking Rescue."
+    },
+    {
+      "name": "Phoebe Waller-Bridge",
+      "description": "Diễn viên Anh sinh năm 1985, đoạt Emmy với Fleabag và A Big Bold Beautiful Journey."
+    },
+    {
+      "name": "Pierce Brosnan",
+      "description": "Diễn viên Ireland sinh năm 1953, huyền thoại với James Bond và The Thursday Murder Club."
+    },
+    {
+      "name": "Pierson Fodé",
+      "description": "Diễn viên Mỹ sinh năm 1991, nổi bật với Naomi và The Wrong Paris."
+    },
+    {
+      "name": "Priyanka Chopra Jonas",
+      "description": "Diễn viên Ấn Độ sinh năm 1982, nổi tiếng với Quantico và Heads of State."
+    },
+    {
+      "name": "Rachel Brosnahan",
+      "description": "Diễn viên Mỹ sinh năm 1990, đoạt Emmy với The Marvelous Mrs. Maisel và Superman."
+    },
+    {
+      "name": "Ralph Fiennes",
+      "description": "Diễn viên Anh sinh năm 1962, đề cử Oscar với Schindler's List và 28 Years Later."
+    },
+    {
+      "name": "Ralph Ineson",
+      "description": "Diễn viên Anh sinh năm 1969, nổi bật với The Witch và The Fantastic 4."
+    },
+    {
+      "name": "Ramiro Blas",
+      "description": "Diễn viên Argentina, nổi bật với El Marginal và Gunman."
+    },
+    {
+      "name": "Rash Flores",
+      "description": "Diễn viên Philippines, tham gia Ligaw và phim địa phương."
+    },
+    {
+      "name": "Ray Fearon",
+      "description": "Diễn viên Anh, nổi bật với Beauty and the Beast và My Fault: London."
+    },
+    {
+      "name": "Ray Wise",
+      "description": "Diễn viên Mỹ sinh năm 1947, nổi tiếng với Twin Peaks và God's Not Dead: In God We Trust."
+    },
+    {
+      "name": "Rebecca Calder",
+      "description": "Diễn viên Anh, tham gia The Conjuring: Last Rites và Love Me Till Monday."
+    },
+    {
+      "name": "Regina Hall",
+      "description": "Diễn viên Mỹ sinh năm 1970, nổi tiếng với Girls Trip và One Battle After Another."
+    },
+    {
+      "name": "Reina Ueda",
+      "description": "Diễn viên lồng tiếng Nhật Bản sinh năm 1994, nổi bật với Kabaneri of the Iron Fortress và Chainsaw Man."
+    },
+    {
+      "name": "Remy Edgerly",
+      "description": "Diễn viên trẻ, lồng tiếng trong Elio và phim hoạt hình."
+    },
+    {
+      "name": "Rhys Coiro",
+      "description": "Diễn viên Mỹ sinh năm 1979, nổi bật với Entourage và Trust."
+    },
+    {
+      "name": "Rhys Ifans",
+      "description": "Diễn viên Wales sinh năm 1967, nổi tiếng với Notting Hill và Venom: The Last Dance."
+    },
+    {
+      "name": "Richard Bellamy",
+      "description": "Diễn viên, tham gia Sirāt và các phim châu Âu."
+    },
+    {
+      "name": "Richard Harmon",
+      "description": "Diễn viên Canada sinh năm 1991, nổi bật với The 100 và Final Destination Bloodlines."
+    },
+    {
+      "name": "Richard Harris",
+      "description": "Diễn viên Ireland sinh năm 1930, huyền thoại với Harry Potter (mất năm 2002)."
+    },
+    {
+      "name": "Richard S. Castellano",
+      "description": "Diễn viên Mỹ sinh năm 1933, nổi tiếng với The Godfather (mất năm 1988)."
+    },
+    {
+      "name": "Rihanna",
+      "description": "Ca sĩ và diễn viên Barbados sinh năm 1988, nổi tiếng với Battleship và Smurfs."
+    },
+    {
+      "name": "Riz Ahmed",
+      "description": "Diễn viên Anh sinh năm 1982, đề cử Oscar với Sound of Metal và Relay."
+    },
+    {
+      "name": "Rob Carlton",
+      "description": "Diễn viên Úc, tham gia Dangerous Animals và phim địa phương."
+    },
+    {
+      "name": "Robb Guinto",
+      "description": "Diễn viên Philippines, nổi bật trong Ligaw và phim địa phương."
+    },
+    {
+      "name": "Robert Downey Jr.",
+      "description": "Diễn viên Mỹ sinh năm 1965, nổi tiếng với Iron Man trong The Avengers."
+    },
+    {
+      "name": "Robert Duvall",
+      "description": "Diễn viên Mỹ sinh năm 1931, đoạt Oscar với Tender Mercies và The Godfather."
+    },
+    {
+      "name": "Robert Sheehan",
+      "description": "Diễn viên Ireland sinh năm 1988, nổi tiếng với The Umbrella Academy và Red Sonja."
+    },
+    {
+      "name": "Ron Livingston",
+      "description": "Diễn viên Mỹ sinh năm 1967, nổi tiếng với Office Space và The Conjuring."
+    },
+    {
+      "name": "Rose Matafeo",
+      "description": "Diễn viên New Zealand, nổi bật với Starstruck và Moana 2."
+    },
+    {
+      "name": "Ruairí O'Connor",
+      "description": "Diễn viên Ireland, tham gia The Conjuring: The Devil Made Me Do It và The Spanish Princess."
+    },
+    {
+      "name": "Ruby Ruiz",
+      "description": "Diễn viên Philippines, nổi bật với Expats và Maalikaya."
+    },
+    {
+      "name": "Rupert Friend",
+      "description": "Diễn viên Anh sinh năm 1981, nổi tiếng với Homeland và Jurassic World Rebirth."
+    },
+    {
+      "name": "Rupert Grint",
+      "description": "Diễn viên Anh sinh năm 1988, huyền thoại với Ron Weasley trong Harry Potter."
+    },
+    {
+      "name": "Rya Kihlstedt",
+      "description": "Diễn viên Mỹ sinh năm 1970, nổi bật với Dexter và Final Destination Bloodlines."
+    },
+    {
+      "name": "Ryan Reynolds",
+      "description": "Diễn viên Canada-Mỹ sinh năm 1976, nổi tiếng với Deadpool & Wolverine."
+    },
+    {
+      "name": "Sadie Katz",
+      "description": "Diễn viên Mỹ, nổi bật trong Wrong Turn 6 và Night Carnage."
+    },
+    {
+      "name": "Sadie Stanley",
+      "description": "Diễn viên Mỹ sinh năm 2001, nổi tiếng với Kim Possible và Karate Kid: Legends."
+    },
+    {
+      "name": "Saksham Sharma",
+      "description": "Diễn viên Ấn Độ trẻ, tham gia The Ice Road: Vengeance."
+    },
+    {
+      "name": "Sally Hawkins",
+      "description": "Diễn viên Anh sinh năm 1976, đề cử Oscar với The Shape of Water và Bring Her Back."
+    },
+    {
+      "name": "Sam Rockwell",
+      "description": "Diễn viên Mỹ sinh năm 1968, đoạt Oscar với Three Billboards và The Bad Guys 2."
+    },
+    {
+      "name": "Sam Worthington",
+      "description": "Diễn viên Úc sinh năm 1976, nổi tiếng với Avatar và Relay."
+    },
+    {
+      "name": "Samara Weaving",
+      "description": "Diễn viên Úc sinh năm 1992, nổi tiếng với Ready or Not và Eenie Meanie."
+    },
+    {
+      "name": "Samuel L. Jackson",
+      "description": "Diễn viên Mỹ sinh năm 1948, huyền thoại với Pulp Fiction và xXx."
+    },
+    {
+      "name": "Sarah Catherine Hook",
+      "description": "Diễn viên Mỹ, nổi bật với First Kill và The Conjuring: The Devil Made Me Do It."
+    },
+    {
+      "name": "Sarah Pidgeon",
+      "description": "Diễn viên Mỹ, tham gia Tiny Beautiful Things và I Know What You Did Last Summer."
+    },
+    {
+      "name": "Sarah Power",
+      "description": "Diễn viên Canada, nổi bật với Good Witch và Sea Change."
+    },
+    {
+      "name": "Sarah Vowell",
+      "description": "Diễn viên lồng tiếng Mỹ, nổi bật với Violet trong The Incredibles."
+    },
+    {
+      "name": "Satoshi Hino",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi bật với Rengoku trong Demon Slayer."
+    },
+    {
+      "name": "Scarlett Johansson",
+      "description": "Diễn viên Mỹ sinh năm 1984, nổi tiếng với Black Widow và Jurassic World Rebirth."
+    },
+    {
+      "name": "Scott Adkins",
+      "description": "Diễn viên Anh sinh năm 1976, nổi tiếng với Undisputed series và Prisoner of War."
+    },
+    {
+      "name": "Scott Baio",
+      "description": "Diễn viên Mỹ sinh năm 1960, nổi tiếng với Happy Days và A Line of Fire."
+    },
+    {
+      "name": "Sean Penn",
+      "description": "Diễn viên Mỹ sinh năm 1960, đoạt hai Oscar với Mystic River và One Battle After Another."
+    },
+    {
+      "name": "Sebastian Chacon",
+      "description": "Diễn viên Mỹ, nổi bật với Daisy Jones & the Six và Humane."
+    },
+    {
+      "name": "Sebastian Eugene Hansen",
+      "description": "Diễn viên trẻ, tham gia A Minecraft Movie."
+    },
+    {
+      "name": "Sebastian Stan",
+      "description": "Diễn viên Romania-Mỹ sinh năm 1982, nổi tiếng với Winter Soldier trong Thunderbolts*."
+    },
+    {
+      "name": "Sergi López",
+      "description": "Diễn viên Tây Ban Nha sinh năm 1965, nổi bật với Pan's Labyrinth và Sirāt."
+    },
+    {
+      "name": "Sergio Podeley",
+      "description": "Diễn viên Argentina, tham gia Gunman và series địa phương."
+    },
+    {
+      "name": "Serkan Çayoğlu",
+      "description": "Diễn viên Thổ Nhĩ Kỳ, nổi bật trong She Said Maybe và phim địa phương."
+    },
+    {
+      "name": "Seán James Sutton",
+      "description": "Diễn viên, tham gia Dead Bride và phim kinh dị."
+    },
+    {
+      "name": "Sharon Stone",
+      "description": "Diễn viên Mỹ sinh năm 1958, huyền thoại với Basic Instinct và Nobody 2."
+    },
+    {
+      "name": "Shawn Licari",
+      "description": "Diễn viên, tham gia Unknown Number: The High School Catfish."
+    },
+    {
+      "name": "Sheena Cole",
+      "description": "Diễn viên Philippines, nổi bật trong Maalikaya."
+    },
+    {
+      "name": "Sheryl Lee Ralph",
+      "description": "Diễn viên Mỹ sinh năm 1956, đoạt Emmy với Abbott Elementary và The Fabulous Four."
+    },
+    {
+      "name": "Shin Eun-soo",
+      "description": "Diễn viên Hàn Quốc sinh năm 2002, nổi bật với Love Untangled và Doona!."
+    },
+    {
+      "name": "Shiori Izawa",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi bật với Sword Art Online và Chainsaw Man."
+    },
+    {
+      "name": "Shogo Sakata",
+      "description": "Diễn viên lồng tiếng Nhật Bản, tham gia Chainsaw Man và anime khác."
+    },
+    {
+      "name": "Sigourney Weaver",
+      "description": "Diễn viên Mỹ sinh năm 1949, huyền thoại với Alien và The Gorge."
+    },
+    {
+      "name": "Simon Davies",
+      "description": "Diễn viên Anh, tham gia Rob1n và phim kinh dị."
+    },
+    {
+      "name": "Simon Pegg",
+      "description": "Diễn viên Anh sinh năm 1970, nổi tiếng với Shaun of the Dead và Mission: Impossible."
+    },
+    {
+      "name": "Sinan Güleç",
+      "description": "Diễn viên Thổ Nhĩ Kỳ, tham gia She Said Maybe và phim địa phương."
+    },
+    {
+      "name": "Sirena Gulamgaus",
+      "description": "Diễn viên trẻ Canada, nổi bật trong Humane và Transplant."
+    },
+    {
+      "name": "Skyler Maxon",
+      "description": "Diễn viên Mỹ, tham gia Sea Change và phim truyền hình."
+    },
+    {
+      "name": "Sophia Hammons",
+      "description": "Diễn viên trẻ Mỹ, tham gia Under the Banner of Heaven và Freakier Friday."
+    },
+    {
+      "name": "Sophie Cookson",
+      "description": "Diễn viên Anh sinh năm 1990, nổi tiếng với Kingsman và Stockholm Bloodbath."
+    },
+    {
+      "name": "Sophie Turner",
+      "description": "Diễn viên Anh sinh năm 1996, nổi tiếng với Game of Thrones và Trust."
+    },
+    {
+      "name": "Sophie Weber",
+      "description": "Diễn viên trẻ, tham gia Unknown Number: The High School Catfish."
+    },
+    {
+      "name": "Spencer Fox",
+      "description": "Diễn viên lồng tiếng Mỹ, nổi bật với Dash trong The Incredibles."
+    },
+    {
+      "name": "Stephen Graham",
+      "description": "Diễn viên Anh sinh năm 1973, nổi tiếng với This Is England và Venom: The Last Dance."
+    },
+    {
+      "name": "Stephen Lang",
+      "description": "Diễn viên Mỹ sinh năm 1952, nổi tiếng với Avatar và Don't Breathe."
+    },
+    {
+      "name": "Steve Zahn",
+      "description": "Diễn viên Mỹ sinh năm 1967, nổi tiếng với Out of Sight và Eenie Meanie."
+    },
+    {
+      "name": "Susan Sarandon",
+      "description": "Diễn viên Mỹ sinh năm 1946, đoạt Oscar với Dead Man Walking và The Fabulous Four."
+    },
+    {
+      "name": "Svenja Jung",
+      "description": "Diễn viên Đức, nổi bật trong Fall for Me và phim châu Âu."
+    },
+    {
+      "name": "Sydney Agudong",
+      "description": "Diễn viên Mỹ sinh năm 2000, nổi bật với NCIS: Hawai'i và Lilo & Stitch."
+    },
+    {
+      "name": "Takahiro Sakurai",
+      "description": "Diễn viên lồng tiếng Nhật Bản sinh năm 1974, nổi bật với Giyu trong Demon Slayer."
+    },
+    {
+      "name": "Teo Briones",
+      "description": "Diễn viên Mỹ sinh năm 2005, nổi bật với Chucky và Final Destination Bloodlines."
+    },
+    {
+      "name": "Terence Yin Chi-Wai",
+      "description": "Diễn viên Hồng Kông, nổi bật với Lara Croft Tomb Raider và Anaconda."
+    },
+    {
+      "name": "Tessyo Genda",
+      "description": "Diễn viên lồng tiếng Nhật Bản, nổi bật trong Akira và Kaiju No. 8."
+    },
+    {
+      "name": "Thea Sofie Loch Næss",
+      "description": "Diễn viên Na Uy sinh năm 1996, nổi bật với The Last Kingdom và The Ugly Stepsister."
+    },
+    {
+      "name": "Theo Trebs",
+      "description": "Diễn viên Đức, tham gia Fall for Me và phim châu Âu."
+    },
+    {
+      "name": "Thiti Mahayotaruk",
+      "description": "Diễn viên Thái, nổi bật với Laila và phim địa phương."
+    },
+    {
+      "name": "Thomas Kretschmann",
+      "description": "Diễn viên Đức sinh năm 1962, nổi tiếng với King Kong và Fall for Me."
+    },
+    {
+      "name": "Tijan Marei",
+      "description": "Diễn viên Đức, tham gia Fall for Me và phim địa phương."
+    },
+    {
+      "name": "Tim Heidecker",
+      "description": "Diễn viên và danh hài Mỹ sinh năm 1976, nổi bật với Tim and Eric và HIM."
+    },
+    {
+      "name": "Timothy V. Murphy",
+      "description": "Diễn viên Ireland, tham gia Sons of Anarchy và The Fabulous Four."
+    },
+    {
+      "name": "Tobias Menzies",
+      "description": "Diễn viên Anh sinh năm 1974, nổi tiếng với The Crown và F1."
+    },
+    {
+      "name": "Toby Kebbell",
+      "description": "Diễn viên Anh sinh năm 1982, nổi bật với Dawn of the Planet of the Apes và The Veteran."
+    },
+    {
+      "name": "Tom Berenger",
+      "description": "Diễn viên Mỹ sinh năm 1949, đề cử Oscar với Platoon và As Good as Dead."
+    },
+    {
+      "name": "Tom Cruise",
+      "description": "Diễn viên Mỹ sinh năm 1962, huyền thoại với Mission: Impossible và The Final Reckoning."
+    },
+    {
+      "name": "Tom Felton",
+      "description": "Diễn viên Anh sinh năm 1987, nổi tiếng với Draco Malfoy trong Harry Potter."
+    },
+    {
+      "name": "Tom Hardy",
+      "description": "Diễn viên Anh sinh năm 1977, nổi tiếng với Inception và Venom: The Last Dance."
+    },
+    {
+      "name": "Tomasz Włosok",
+      "description": "Diễn viên Ba Lan, nổi bật với Corpus Christi và How I Became a Gangster."
+    },
+    {
+      "name": "Tomori Kusunoki",
+      "description": "Diễn viên lồng tiếng Nhật Bản sinh năm 1999, nổi bật với Makima trong Chainsaw Man."
+    },
+    {
+      "name": "Tony Curran",
+      "description": "Diễn viên Scotland sinh năm 1969, nổi bật với Underworld: Evolution và The Veteran."
+    },
+    {
+      "name": "Tony Hale",
+      "description": "Diễn viên Mỹ sinh năm 1970, đoạt Emmy với Veep và Inside Out 2."
+    },
+    {
+      "name": "Tony Jaa",
+      "description": "Diễn viên Thái sinh năm 1976, huyền thoại với Ong-Bak và Striking Rescue."
+    },
+    {
+      "name": "Tony Leung Ka-fai",
+      "description": "Diễn viên Hồng Kông sinh năm 1958, nổi bật với The Lover và The Shadow's Edge."
+    },
+    {
+      "name": "Tracey Ullman",
+      "description": "Diễn viên Anh sinh năm 1959, nổi tiếng với The Tracey Ullman Show và Corpse Bride."
+    },
+    {
+      "name": "Trisanu Soranun",
+      "description": "Diễn viên Thái, tham gia Love Untangled và phim địa phương."
+    },
+    {
+      "name": "Tut Nyuot",
+      "description": "Diễn viên trẻ, tham gia The Long Walk và vai thiếu nhi."
+    },
+    {
+      "name": "Tyriq Withers",
+      "description": "Diễn viên Mỹ, nổi bật với Tell Me Lies và I Know What You Did Last Summer."
+    },
+    {
+      "name": "Vanessa Kirby",
+      "description": "Diễn viên Anh sinh năm 1988, đề cử Oscar với Pieces of a Woman và The Fantastic 4."
+    },
+    {
+      "name": "Vera Farmiga",
+      "description": "Diễn viên Mỹ sinh năm 1973, nổi tiếng với The Conjuring series."
+    },
+    {
+      "name": "Vern Kaye",
+      "description": "Diễn viên Philippines, tham gia Boss Ma'am và phim địa phương."
+    },
+    {
+      "name": "Vin Diesel",
+      "description": "Diễn viên Mỹ sinh năm 1967, huyền thoại với Fast & Furious và xXx."
+    },
+    {
+      "name": "Vineet Kumar",
+      "description": "Diễn viên Ấn Độ, nổi bật với Mukkabaaz và Laila."
+    },
+    {
+      "name": "Ving Rhames",
+      "description": "Diễn viên Mỹ sinh năm 1959, nổi tiếng với Pulp Fiction và Mission: Impossible."
+    },
+    {
+      "name": "Violet McGraw",
+      "description": "Diễn viên trẻ Mỹ, nổi bật với The Haunting of Hill House và M3GAN 2.0."
+    },
+    {
+      "name": "Vishwak Sen",
+      "description": "Diễn viên Ấn Độ sinh năm 1995, nổi bật với Falaknuma Das và Laila."
+    },
+    {
+      "name": "Walker Scobell",
+      "description": "Diễn viên trẻ Mỹ sinh năm 2009, nổi tiếng với The Adam Project và Secret Headquarters."
+    },
+    {
+      "name": "Wallis Day",
+      "description": "Diễn viên Anh sinh năm 1994, nổi tiếng với Batwoman và Red Sonja."
+    },
+    {
+      "name": "Wang Xingchen",
+      "description": "Diễn viên Trung Quốc, tham gia Anaconda và phim hành động."
+    },
+    {
+      "name": "Warintorn Panhakarn",
+      "description": "Diễn viên Thái, nổi bật với My Husband in Law và Same Day with Someone."
+    },
+    {
+      "name": "Wataru Katoh",
+      "description": "Diễn viên lồng tiếng Nhật Bản, tham gia Kaiju No. 8 và anime."
+    },
+    {
+      "name": "Willa Fitzgerald",
+      "description": "Diễn viên Mỹ sinh năm 1991, nổi bật với Scream series và Relay."
+    },
+    {
+      "name": "William Feng",
+      "description": "Diễn viên Trung Quốc sinh năm 1978, nổi tiếng với Wolf Totem và Detective Dee."
+    },
+    {
+      "name": "William Houston",
+      "description": "Diễn viên Anh, tham gia The Gorge và phim châu Âu."
+    },
+    {
+      "name": "Wunmi Mosaku",
+      "description": "Diễn viên Anh-Nigeria sinh năm 1984, nổi bật với Loki và Sinners."
+    },
+    {
+      "name": "Xing Yu",
+      "description": "Diễn viên Trung Quốc, võ sĩ, nổi bật với Ip Man và Striking Rescue."
+    },
+    {
+      "name": "Yonas Kibreab",
+      "description": "Diễn viên trẻ Mỹ, lồng tiếng Elio trong Elio."
+    },
+    {
+      "name": "Yoshitsugu Matsuoka",
+      "description": "Diễn viên lồng tiếng Nhật Bản sinh năm 1986, nổi tiếng với Kirito trong Sword Art Online và Demon Slayer."
+    },
+    {
+      "name": "Youn Sang-hyun",
+      "description": "Diễn viên Hàn Quốc, tham gia Love Untangled và các drama."
+    },
+    {
+      "name": "Yu Shi",
+      "description": "Diễn viên Trung Quốc, nổi bật trong Creation of the Gods II."
+    },
+    {
+      "name": "Yunjin Kim",
+      "description": "Diễn viên Hàn-Mỹ sinh năm 1973, nổi tiếng với Lost và KPop Demon Hunters."
+    },
+    {
+      "name": "Yvonne Orji",
+      "description": "Diễn viên Mỹ-Nigeria sinh năm 1983, nổi bật với Insecure và The Wrong Paris."
+    },
+    {
+      "name": "Zach Galifianakis",
+      "description": "Diễn viên Mỹ sinh năm 1969, nổi tiếng với The Hangover và Lilo & Stitch."
+    },
+    {
+      "name": "Zhang Zifeng",
+      "description": "Diễn viên Trung Quốc sinh năm 2001, nổi bật với Sister và The Shadow's Edge."
+    },
+    {
+      "name": "Zoe Saldaña",
+      "description": "Diễn viên Mỹ sinh năm 1978, nổi tiếng với Avatar, Guardians of the Galaxy và Elio."
+    },
+    {
+      "name": "Zoë Bleu Sidel",
+      "description": "Diễn viên trẻ, tham gia Dracula: A Love Tale và vai thiếu nhi."
+    },
+    {
+      "name": "Zoë Winters",
+      "description": "Diễn viên Mỹ, nổi bật với Succession và Materialists."
+    },
+    {
+      "name": "Álvaro Morte",
+      "description": "Diễn viên Tây Ban Nha sinh năm 1975, nổi tiếng với Money Heist và Aztec Batman."
+    },
+    {
+      "name": "Ṣọpẹ́ Dìrísù",
+      "description": "Diễn viên Anh-Nigeria, nổi bật với Gangs of London và The Gorge."
+    }
+]
